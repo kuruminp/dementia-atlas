@@ -1,20 +1,46 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-11-28T21:58:01+00:00",
+    "fetched_at": "2026-11-29T21:58:42+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 407,
+    "archive_count": 408,
     "lookback_days": 14,
-    "newly_added": 11,
+    "newly_added": 1,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43106589",
+      "title": "Prevalence and incidence of epilepsy in patients with Alzheimer's disease: a systematic review with meta-analysis of comorbid prevalence.",
+      "journal": "Journal of neurology",
+      "date": "2026-11-28",
+      "pubmed_entry_date": "2026-11-28",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "doi": "10.1007/s00415-026-14282-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106589/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-11-30"
+    },
     {
       "id": "43106079",
       "title": "Definition of a \"Psychosocial\" Intervention in Dementia Care.",
