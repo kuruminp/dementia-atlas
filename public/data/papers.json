@@ -1,20 +1,343 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-11-29T21:58:42+00:00",
+    "fetched_at": "2026-12-01T05:21:14+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 408,
+    "archive_count": 422,
     "lookback_days": 14,
-    "newly_added": 1,
+    "newly_added": 14,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43113148",
+      "title": "Blood DNA methylation traces an epigenetic trajectory across stages of dementia.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-11",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "mci",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.72038",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113148/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43113144",
+      "title": "Exploratory diagnostic and cognitive stratification value of cutaneous phosphorylated α-synuclein and tau217 in Parkinson's disease and multiple system atrophy.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-11",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.72040",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113144/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43112098",
+      "title": "Association between sleep duration and cognitive performance in older adults: A cross-sectional analysis of NHANES 2011-2014.",
+      "journal": "Medicine",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1097/MD.0000000000051648",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112098/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43111902",
+      "title": "Implementation of a standardized Video-based Asynchronous Neurological Examination (VANE) in a multi-center observational study of Alzheimer's disease (AD) and AD related dementias.",
+      "journal": "Neuroepidemiology",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1159/ned/adwag076",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111902/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43111821",
+      "title": "Speech-Derived Digital Biomarkers from a Brief Video-Recorded Dual-Task Test Differentiate Mild Cognitive Impairment: A Multisite Cohort Study.",
+      "journal": "Gerontology",
+      "date": "2026-11-27",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "doi": "10.1159/ger/acxag003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111821/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43111696",
+      "title": "Diffusion tensor imaging in idiopathic normal pressure hydrocephalus: a systematic review and meta-analysis versus healthy controls and alzheimer's disease.",
+      "journal": "Japanese journal of radiology",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s11604-026-02127-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111696/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43111001",
+      "title": "Functional network characteristics of cognitive impairment in late-onset depression: An exploratory structure-function mapping study.",
+      "journal": "Psychiatry research",
+      "date": "2026-11-26",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.psychres.2026.117627",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111001/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43110313",
+      "title": "New-onset osteoporosis and cognitive trajectories in middle-aged and older adults: A longitudinal mixed effects analysis of two cohorts.",
+      "journal": "Bone",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.bone.2026.118185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110313/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43109805",
+      "title": "Associations Between Activities of Daily Living and Alzheimer's Disease-related Fluid Biomarkers: A Systematic Review.",
+      "journal": "The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry",
+      "date": "2026-11-10",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.jagp.2026.11.004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109805/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43109555",
+      "title": "Case-enriched rare variants in Alzheimer's disease show higher predicted regulatory impact.",
+      "journal": "Cell reports",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.celrep.2026.118374",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109555/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43109471",
+      "title": "Prevalence of Vascular Dementia in a Population-Based Autopsy Study in Brazil.",
+      "journal": "Neuroepidemiology",
+      "date": "2026-10-27",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "vascular",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1159/ned/adwag046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109471/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43109223",
+      "title": "Prevalent Stroke, Fatigue, and Incident Dementia Risk in the UK Biobank.",
+      "journal": "Cerebrovascular diseases (Basel, Switzerland)",
+      "date": "2026-09-05",
+      "pubmed_entry_date": "2026-11-30",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1159/ced/accag021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109223/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43107931",
+      "title": "Multimodal cognitive and upper-limb motor markers for distinguishing mild and moderate dementia in older adults.",
+      "journal": "BMC geriatrics",
+      "date": "2026-09-07",
+      "pubmed_entry_date": "2026-11-29",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12877-026-08249-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107931/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
+    {
+      "id": "43107829",
+      "title": "Associations of outdoor and household air pollution levels with cognitive performance in older adults in India.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-11",
+      "pubmed_entry_date": "2026-11-29",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.71990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-01"
+    },
     {
       "id": "43106589",
       "title": "Prevalence and incidence of epilepsy in patients with Alzheimer's disease: a systematic review with meta-analysis of comorbid prevalence.",
