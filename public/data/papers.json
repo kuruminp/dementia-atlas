@@ -1,20 +1,318 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-02T12:48:32+00:00",
+    "fetched_at": "2026-12-03T16:58:20+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 434,
+    "archive_count": 448,
     "lookback_days": 14,
-    "newly_added": 12,
+    "newly_added": 14,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43130598",
+      "title": "How diet affects brain connectivity, cognitive function and mood: a systematic review.",
+      "journal": "Nutritional neuroscience",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1080/1028415X.2026.2761579",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130598/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43129882",
+      "title": "Relationship between brain amyloid deposition in PET imaging and body adiposity: A systematic review.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1177/13872877261511217",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129882/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43129880",
+      "title": "Predictors of amyloid-related imaging abnormalities in a real-world cohort treated with anti-amyloid therapy.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261513160",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129880/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43129086",
+      "title": "Infection and inflammation as risk factors for post-stroke cognitive impairment and dementia: a systematic review and meta-analysis.",
+      "journal": "EClinicalMedicine",
+      "date": "2026-11-14",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.eclinm.2026.104328",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129086/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43128515",
+      "title": "Postmortem brain lipidomics in Alzheimer's disease and Lewy body dementias: a systematic review of disease-specific signatures and shared vulnerabilities.",
+      "journal": "Frontiers in aging neuroscience",
+      "date": "2026-11-18",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "dlb",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fnagi.2026.1930106",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128515/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43127839",
+      "title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation.",
+      "journal": "Journal of clinical pharmacology",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase III"
+      ],
+      "doi": "10.1002/jcph.70297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127839/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "clinical_trial"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43127591",
+      "title": "Mortality-trained MRI brain age acceleration mediates sex-specific associations between health-related phenotypes and incident dementia.",
+      "journal": "Journal of translational medicine",
+      "date": "2026-09-12",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12967-026-08912-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127591/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43127061",
+      "title": "Hemispheric tau asymmetry in Alzheimer's disease and its associations with accelerated clinical progression and tau accumulation.",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00259-026-08318-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127061/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43125586",
+      "title": "Temporal Trends in the Incidence and Excess Risk of Dementia After Stroke.",
+      "journal": "Neurology",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1212/WNL.0000000000218888",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125586/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43124246",
+      "title": "Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.",
+      "journal": "Science translational medicine",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1126/scitranslmed.aeh1371",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124246/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43122763",
+      "title": "Rhinitis, Sinusitis, and Risk of Dementia: A Systematic Review and Meta-Analysis.",
+      "journal": "Neuroepidemiology",
+      "date": "2026-09-08",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1159/ned/adwag032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122763/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43122170",
+      "title": "Anticholinergic and benzodiazepine use in dementia: a systematic review with meta-analysis of anticholinergic burden and all-cause mortality.",
+      "journal": "Frontiers in psychiatry",
+      "date": "2026-11-17",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fpsyt.2026.1935225",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122170/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
+    {
+      "id": "43121633",
+      "title": "Routine vitamin B12, folate and thyroid biomarkers, cognitive trajectory and mortality in older adults with neurocognitive disorders: a retrospective cohort study.",
+      "journal": "Frontiers in aging neuroscience",
+      "date": "2026-11-17",
+      "pubmed_entry_date": "2026-12-02",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fnagi.2026.1933671",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121633/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
+    },
     {
       "id": "43120867",
       "title": "Association of atypical antipsychotic use with mortality risk in patients with behavioural and psychological symptoms of dementia.",
@@ -227,6 +525,29 @@
       "priority_score": 7,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-02"
+    },
+    {
+      "id": "43117574",
+      "title": "Association between periodontal pathogens and Alzheimer’s disease dementia: A systematic review.",
+      "journal": "Biomedica : revista del Instituto Nacional de Salud",
+      "date": "2026-10-16",
+      "pubmed_entry_date": "2026-12-01",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "doi": "10.7705/biomedica.8216",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117574/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-04"
     },
     {
       "id": "43116440",
