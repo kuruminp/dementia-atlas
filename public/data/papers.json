@@ -1,20 +1,365 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-03T16:58:20+00:00",
+    "fetched_at": "2026-12-04T22:16:29+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 448,
+    "archive_count": 463,
     "lookback_days": 14,
-    "newly_added": 14,
+    "newly_added": 15,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43137453",
+      "title": "Racial Differences in Hospital Discharge Pathways and Inpatient Mortality Across the Dementia Care Trajectory.",
+      "journal": "The Gerontologist",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1093/geront/gnag270",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137453/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43135781",
+      "title": "Association of short sleep combined with obesity with dementia risk.",
+      "journal": "Nature progress. Brain health",
+      "date": "2026-11-25",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s44559-026-00004-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135781/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43134930",
+      "title": "Emergency preparedness support for caregivers of persons with dementia: a randomized controlled trial of the Disaster PrepWise-Caregiving Program.",
+      "journal": "Frontiers in public health",
+      "date": "2026-11-19",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fpubh.2026.2010784",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134930/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43134695",
+      "title": "Pharmacological and non-pharmacological interventions for delirium superimposed on dementia: a systematic review.",
+      "journal": "Frontiers in neuroscience",
+      "date": "2026-11-19",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fnins.2026.1983338",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134695/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43134543",
+      "title": "Adverse childhood experiences and risk of dementia and cognitive decline in older adults: a systematic review and dose-response meta-analysis of prospective cohorts.",
+      "journal": "Frontiers in aging neuroscience",
+      "date": "2026-11-19",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fnagi.2026.1952315",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134543/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43133795",
+      "title": "Estimating Alzheimer's disease pathology using composite plasma biomarker probability scores in COMPASS-ND.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.71897",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133795/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43133543",
+      "title": "A short, automated speech-based assessment detects mild cognitive impairment and dementia: a multicenter study with independent external validation.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-09-09",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13195-026-02177-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133543/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43133409",
+      "title": "Predicting clinical dementia rating scores from neuropsychological testing: a machine learning study in a large clinical cohort.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-09-09",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13195-026-02169-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133409/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43133337",
+      "title": "Cerebrospinal fluid ubiquitin as a biomarker across neurodegenerative dementias: a systematic review and meta-analysis.",
+      "journal": "BMC neurology",
+      "date": "2026-09-15",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1186/s12883-026-05332-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133337/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43133278",
+      "title": "Development and validation of a nomogram for predicting mild cognitive impairment in older patients with chronic heart failure.",
+      "journal": "BMC geriatrics",
+      "date": "2026-09-14",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12877-026-07815-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133278/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43133226",
+      "title": "Systematic review and meta-analysis of intermittent theta burst stimulation therapy for improving cognitive function in the elderly population.",
+      "journal": "BMC geriatrics",
+      "date": "2026-09-12",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1186/s12877-026-08263-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133226/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43132740",
+      "title": "Incidence and correlates of mild cognitive impairment, Alzheimer's disease, and related dementias among post-9/11 veterans: Findings from the Millennium Cohort Study.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.72047",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132740/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43131393",
+      "title": "Benzodiazepine and Z-drug use in middle-aged adults with a family history of dementia: Clinical correlates and CAIDE-defined dementia risk.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261513314",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131393/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43131069",
+      "title": "Safety Profile of Transcranial Magnetic Stimulation in Patients with Non-Alzheimer's dementias and related cognitive disorders: A Systematic Review.",
+      "journal": "European neurology",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1159/ene/acsag018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131069/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43130612",
+      "title": "Population and natural-cohort evidence that myeloperoxidase inhibition lowers dementia mortality and Alzheimer's disease incidence: a hydrogen peroxide-targeted, haematologically enabled dapsone strategy.",
+      "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00210-026-06081-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130612/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-05"
+    },
     {
       "id": "43130598",
       "title": "How diet affects brain connectivity, cognitive function and mood: a systematic review.",
