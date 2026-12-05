@@ -1,20 +1,248 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-04T22:16:29+00:00",
+    "fetched_at": "2026-12-05T22:06:31+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 463,
+    "archive_count": 473,
     "lookback_days": 14,
-    "newly_added": 15,
+    "newly_added": 10,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43140120",
+      "title": "Oral health and the risk of dementia: a systematic review, meta-analysis, and comparative evaluation against established systemic risk factors.",
+      "journal": "BMC oral health",
+      "date": "2026-09-16",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1186/s12903-026-09915-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140120/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43140067",
+      "title": "Immediate task-specific and delayed generalized adaptations to variable dual-task training in community-dwelling older adults: a randomized waitlist-controlled trial.",
+      "journal": "BMC geriatrics",
+      "date": "2026-11-06",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12877-026-08667-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140067/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43140016",
+      "title": "Objective and subjective masticatory performance and risk of functional disability or death in older adults with and without dementia: a cohort study.",
+      "journal": "GeroScience",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s11357-026-02711-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140016/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43139954",
+      "title": "Glaucoma and the risk of incident dementia: a systematic review and meta-analysis.",
+      "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+      "date": "2026-12-05",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00417-026-07640-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139954/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43139807",
+      "title": "The interplay of PICALM with APOE ε4 on Alzheimer's disease: clues from two longitudinal cohorts and proteomic studies.",
+      "journal": "Translational psychiatry",
+      "date": "2026-09-15",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s41398-026-04453-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139807/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43139096",
+      "title": "Cognitive Benefits of Probiotics for Individuals with Mild Cognitive Impairment: A Systematic Review and Meta-Analysis of Clinical Trials.",
+      "journal": "Clinical nutrition ESPEN",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.clnesp.2026.105274",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139096/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43138735",
+      "title": "Opportunities for Bisphosphonate Discontinuation Among Older Nursing Home Residents With Dementia.",
+      "journal": "Journal of the American Medical Directors Association",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jamda.2026.106568",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138735/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43138536",
+      "title": "Digital Clock Drawing, Subjective Cognitive Decline, and Risk for Mild Cognitive Impairment and All-Cause and Alzheimer Disease Dementia.",
+      "journal": "Neurology",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1212/WNL.0000000000218822",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138536/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43138099",
+      "title": "An interpretable multimodal neuroimaging framework for Alzheimer's disease diagnosis with evidence-grounded personalized clinical reporting: a multi-cohort validation study.",
+      "journal": "IEEE transactions on medical imaging",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1109/TMI.2026.3760491",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138099/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
+    {
+      "id": "43137878",
+      "title": "Handgrip strength asymmetry and weakness in associations with incident cognitive impairment and dementia.",
+      "journal": "GeroScience",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "mci",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s11357-026-02673-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137878/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-06"
+    },
     {
       "id": "43137453",
       "title": "Racial Differences in Hospital Discharge Pathways and Inpatient Mortality Across the Dementia Care Trajectory.",
