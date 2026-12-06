@@ -1,20 +1,183 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-05T22:06:31+00:00",
+    "fetched_at": "2026-12-06T22:11:35+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 473,
+    "archive_count": 480,
     "lookback_days": 14,
-    "newly_added": 10,
+    "newly_added": 7,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43143450",
+      "title": "Psychiatric Diagnoses, Psychotropic Exposure, and Long-Term Survival in Alzheimer Disease: A Multidomain Retrospective Cohort Study.",
+      "journal": "The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry",
+      "date": "2026-11-17",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jagp.2026.11.008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143450/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
+    {
+      "id": "43142973",
+      "title": "Park access, population density, and dementia risk among older adults: the JAGES longitudinal cohort study.",
+      "journal": "Archives of gerontology and geriatrics",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.archger.2026.106502",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142973/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
+    {
+      "id": "43142818",
+      "title": "Association of Neck Circumference With Incident Dementia Risk: A Prospective Cohort Study.",
+      "journal": "Journal of the American Medical Directors Association",
+      "date": "2026-12-05",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jamda.2026.106594",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142818/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
+    {
+      "id": "43142415",
+      "title": "Metabolic signature of Mediterranean diet adherence and risk of dementia: a prospective analysis in the UK Biobank cohort.",
+      "journal": "European journal of nutrition",
+      "date": "2026-12-05",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s00394-026-04162-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142415/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
+    {
+      "id": "43142317",
+      "title": "Trajectories of Social Asymmetry and Risk of Incident Dementia: A 16-Year Prospective Cohort Study.",
+      "journal": "Journal of geriatric psychiatry and neurology",
+      "date": "2026-12-05",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/08919887261515361",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142317/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
+    {
+      "id": "43141858",
+      "title": "Subjective cognitive decline, early and late mild cognitive impairment. Progression to incident dementia.",
+      "journal": "Dementia & neuropsychologia",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1590/1980-5764-DN-2026-0523",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141858/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
+    {
+      "id": "43140862",
+      "title": "Thiazide diuretics as a potential drug class for dementia repurposing trials. Evidence from clinical, research and genetic data.",
+      "journal": "Cerebral circulation - cognition and behavior",
+      "date": "2026-11-17",
+      "pubmed_entry_date": "2026-12-05",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.cccb.2026.100575",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140862/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-07"
+    },
     {
       "id": "43140120",
       "title": "Oral health and the risk of dementia: a systematic review, meta-analysis, and comparative evaluation against established systemic risk factors.",
