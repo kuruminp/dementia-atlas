@@ -1,20 +1,238 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-06T22:11:35+00:00",
+    "fetched_at": "2026-12-08T03:54:38+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 480,
+    "archive_count": 561,
     "lookback_days": 14,
-    "newly_added": 7,
+    "newly_added": 81,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43148118",
+      "title": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+      "journal": "Neurology",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1212/WNL.0000000000218862",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148118/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43148117",
+      "title": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
+      "journal": "Neurology",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "doi": "10.1212/WNL.0000000000218896",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148117/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43147981",
+      "title": "Does Preexisting Dementia Lead to Adverse Outcomes after Stroke? A Systematic Review and Meta-Analysis.",
+      "journal": "Dementia and geriatric cognitive disorders",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1159/000549953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147981/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43147979",
+      "title": "All-Cause Mortality Associated with Antipsychotic Use in People Living with Dementia and Neuropsychiatric Symptoms: Secondary Analysis of a Systematic Review and Meta-Analysis.",
+      "journal": "Dementia and geriatric cognitive disorders",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1159/000550953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147979/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43147178",
+      "title": "[Efficacy and safety of Cortexin in the treatment of cognitive impairment of vascular origin (results of a multicenter, double-blind, placebo-controlled study)].",
+      "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+      "date": "2026",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "English Abstract"
+      ],
+      "doi": "10.17116/jnevro2026126111104",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147178/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "multicenter"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43145911",
+      "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+      "journal": "Current Alzheimer research",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "vascular",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.2174/0115672050531865261113052433",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145911/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43145382",
+      "title": "Predicting time-to-progression in Alzheimer's disease using artificial intelligence for survival analysis models: a systematic review and meta-analysis.",
+      "journal": "BMC medical informatics and decision making",
+      "date": "2026-09-16",
+      "pubmed_entry_date": "2026-12-06",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1186/s12911-026-03822-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145382/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43144964",
+      "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
+      "journal": "Internal medicine journal",
+      "date": "2026-12-06",
+      "pubmed_entry_date": "2026-12-06",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/imj.70698",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43144585",
+      "title": "Dose-response relationship between exercise and cognitive function in older people with mild cognitive impairment: a Bayesian network meta-analysis.",
+      "journal": "Age and ageing",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-12-06",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Systematic Review"
+      ],
+      "doi": "10.1093/ageing/afag349",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144585/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
     {
       "id": "43143450",
       "title": "Psychiatric Diagnoses, Psychotropic Exposure, and Long-Term Survival in Alzheimer Disease: A Multidomain Retrospective Cohort Study.",
@@ -91,7 +309,7 @@
       "journal": "European journal of nutrition",
       "date": "2026-12-05",
       "pubmed_entry_date": "2026-12-05",
-      "disease": "other",
+      "disease": "ad",
       "topic": "biomarker",
       "publication_types": [
         "Journal Article"
@@ -188,7 +406,9 @@
       "topic": "other",
       "publication_types": [
         "Journal Article",
-        "Systematic Review"
+        "Systematic Review",
+        "Meta-Analysis",
+        "Comparative Study"
       ],
       "doi": "10.1186/s12903-026-09915-x",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140120/",
@@ -210,7 +430,8 @@
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial"
       ],
       "doi": "10.1186/s12877-026-08667-1",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140067/",
@@ -360,6 +581,29 @@
       "selected_on": "2026-12-06"
     },
     {
+      "id": "43138485",
+      "title": "Gray matter abnormalities in late life depression with and without mild cognitive impairment.",
+      "journal": "Cerebral cortex (New York, N.Y. : 1991)",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1093/cercor/bhag203",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138485/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
       "id": "43138099",
       "title": "An interpretable multimodal neuroimaging framework for Alzheimer's disease diagnosis with evidence-grounded personalized clinical reporting: a multi-cohort validation study.",
       "journal": "IEEE transactions on medical imaging",
@@ -407,6 +651,29 @@
       "selected_on": "2026-12-06"
     },
     {
+      "id": "43137711",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_008911",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137711/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
       "id": "43137453",
       "title": "Racial Differences in Hospital Discharge Pathways and Inpatient Mortality Across the Dementia Care Trajectory.",
       "journal": "The Gerontologist",
@@ -428,6 +695,1588 @@
       "priority_score": 8,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43137434",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010497",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137434/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137420",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_002444",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137420/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137407",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_006181",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137407/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137371",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_004405",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137371/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137368",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_003789",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137368/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137344",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_002807",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137344/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137340",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_004831",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137340/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137329",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71965_000408",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137329/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137283",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009695",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137283/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137224",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137224/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137221",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "doi": "10.1002/alz71965_010240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137221/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137218",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009486",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137218/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137200",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009488",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137200/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137197",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009482",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137197/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137194",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010457",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137194/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137188",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_010697",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137188/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137174",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_001688",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137174/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137165",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_004705",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137165/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137162",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_003924",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137162/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137130",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "dlb",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010752",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137130/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137121",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71965_005370",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137121/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137103",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ftd",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010713",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137103/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137071",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_002087",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137071/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137006",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_005765",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137006/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43137003",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009505",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137003/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136996",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010969",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136996/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136988",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010097",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136988/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136953",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_007338",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136953/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136935",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_002488",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136935/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136906",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_011054",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136906/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136891",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010316",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136891/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136877",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_008831",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136877/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136875",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_006909",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136875/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136861",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ftd",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_004762",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136861/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136840",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Introductory Journal Article"
+      ],
+      "doi": "10.1002/alz71965_005810",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136840/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136839",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "dlb",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010167",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136839/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136832",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_008849",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136832/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136816",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_002532",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136816/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136812",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_003880",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136812/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136774",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ftd",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_002798",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136774/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136773",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_003633",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136773/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136772",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_002762",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136772/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136748",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_004507",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136748/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136745",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_001008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136745/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136714",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_001474",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136714/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136713",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_002312",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136713/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136700",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_007383",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136700/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136695",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009782",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136695/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136694",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010546",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136694/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136689",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136689/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136667",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_007146",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136667/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136662",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009566",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136662/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136654",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_009363",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136654/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136640",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010312",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136640/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136632",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_001830",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136632/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136631",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010358",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136631/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136582",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_006570",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136582/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136563",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_003698",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136563/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136512",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_010103",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136512/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136490",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_008767",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136490/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136471",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_008759",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136471/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136439",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_008925",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136439/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136426",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_007236",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136426/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136410",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_005046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136410/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136389",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz71965_004328",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136389/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136386",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71965_005896",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136386/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136300",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_003271",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136300/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136291",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71965_003214",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136291/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
     },
     {
       "id": "43135781",
@@ -461,7 +2310,8 @@
       "disease": "ad",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial"
       ],
       "doi": "10.3389/fpubh.2026.2010784",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134930/",
@@ -553,7 +2403,9 @@
       "disease": "mci",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study",
+        "Validation Study"
       ],
       "doi": "10.1186/s13195-026-02177-3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43133543/",
@@ -561,9 +2413,10 @@
       "research_type": "validation",
       "selection_signals": [
         "validation",
+        "multicenter",
         "independent"
       ],
-      "priority_score": 9,
+      "priority_score": 11,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-05"
     },
@@ -591,16 +2444,40 @@
       "selected_on": "2026-12-05"
     },
     {
+      "id": "43133362",
+      "title": "Development and validation of dementia diagnosis in adults through machine learning frameworks: a cross-sectional study using clinical and imaging data.",
+      "journal": "BMC medical informatics and decision making",
+      "date": "2026-09-15",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "doi": "10.1186/s12911-026-03837-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133362/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
+    },
+    {
       "id": "43133337",
       "title": "Cerebrospinal fluid ubiquitin as a biomarker across neurodegenerative dementias: a systematic review and meta-analysis.",
       "journal": "BMC neurology",
       "date": "2026-09-15",
       "pubmed_entry_date": "2026-12-04",
-      "disease": "other",
+      "disease": "ad",
       "topic": "biomarker",
       "publication_types": [
         "Journal Article",
-        "Systematic Review"
+        "Systematic Review",
+        "Meta-Analysis"
       ],
       "doi": "10.1186/s12883-026-05332-3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43133337/",
@@ -623,7 +2500,8 @@
       "disease": "mci",
       "topic": "biomarker",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Validation Study"
       ],
       "doi": "10.1186/s12877-026-07815-x",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43133278/",
@@ -647,6 +2525,7 @@
       "topic": "treatment",
       "publication_types": [
         "Journal Article",
+        "Meta-Analysis",
         "Systematic Review"
       ],
       "doi": "10.1186/s12877-026-08263-3",
@@ -705,6 +2584,31 @@
       "priority_score": 8,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-05"
+    },
+    {
+      "id": "43131266",
+      "title": "Subtle Cognitive Decline Phenotypes and Associations With Biomarkers and Dementia Risk in the Atherosclerosis Risk in Communities Study.",
+      "journal": "Neurology",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-03",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "doi": "10.1212/WNL.0000000000218762",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131266/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-08"
     },
     {
       "id": "43131069",
