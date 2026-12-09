@@ -1,20 +1,299 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-08T03:54:38+00:00",
+    "fetched_at": "2026-12-09T01:05:33+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 561,
+    "archive_count": 575,
     "lookback_days": 14,
-    "newly_added": 81,
+    "newly_added": 14,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43152492",
+      "title": "Meta-analysis of glucose metabolism across Alzheimer's, Parkinson's and ALS reveals distinct patterns of cortical hypometabolism versus subcortical hypermetabolism with disease-specific spatial signatures.",
+      "journal": "Scientific reports",
+      "date": "2026-09-06",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1038/s41598-026-69898-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152492/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43152363",
+      "title": "Objectively and subjectively measured physical activity levels of adults with mild cognitive impairment: A systematic review and meta-analysis.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-08",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1177/13872877261505483",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152363/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43150931",
+      "title": "Delirium Etiologic Subtypes and Subsequent Dementia Risk.",
+      "journal": "International journal of geriatric psychiatry",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/gps.70275",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150931/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43150906",
+      "title": "Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta-analysis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1002/alz.72067",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150906/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43150902",
+      "title": "Uncovering onset-associated early plasma proteomic changes in Alzheimer's disease through onset-anchored changepoint mixed-effects model.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "doi": "10.1002/alz.72053",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150902/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43149711",
+      "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer's disease.",
+      "journal": "Nature aging",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s43587-026-01267-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149711/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43149638",
+      "title": "Sex differences in the prevalence and incidence of motoric cognitive risk syndrome: a systematic review and meta-analysis.",
+      "journal": "npj aging",
+      "date": "2026-08-26",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s41514-026-00499-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149638/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43149556",
+      "title": "Mapping hippocampal subfield heterogeneity across neurological disorders by normative modeling.",
+      "journal": "Nature communications",
+      "date": "2026-11-03",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s41467-026-79269-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149556/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43149471",
+      "title": "Alzheimer's disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study.",
+      "journal": "The Lancet. Digital health",
+      "date": "2027-09-17",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.landig.2026.101034",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149471/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43148973",
+      "title": "Effects of the Mobile-Based Mediterranean-DASH Intervention for Neurodegenerative Delay Diet Intervention on Cognitive Function and Related Outcomes in Older Adults With Mild Cognitive Impairment: Randomized Controlled Trial.",
+      "journal": "JMIR mHealth and uHealth",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.2196/98779",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148973/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43148780",
+      "title": "Salivary protein biomarkers for diagnosing Alzheimer's disease: A systematic review and meta-analysis of the diagnostic accuracy.",
+      "journal": "International journal of biological macromolecules",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ijbiomac.2026.155519",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148780/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43148449",
+      "title": "The Risk of Stroke, Myocardial Infarction, Dementia, and Mortality Differs Between Antihypertensive Medication Classes: A Longitudinal Cohort Study in the Netherlands.",
+      "journal": "Journal of the American Medical Directors Association",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jamda.2026.106577",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148449/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
     {
       "id": "43148118",
       "title": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
@@ -112,6 +391,29 @@
       "selected_on": "2026-12-08"
     },
     {
+      "id": "43147978",
+      "title": "Digital Cognitive Assessment for Older Adults: Validation of an Automated Three-Module Tool for Mild Cognitive Impairment and Dementia Screening.",
+      "journal": "Dementia and geriatric cognitive disorders",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "doi": "10.1159/000549530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147978/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
+    },
+    {
       "id": "43147178",
       "title": "[Efficacy and safety of Cortexin in the treatment of cognitive impairment of vascular origin (results of a multicenter, double-blind, placebo-controlled study)].",
       "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
@@ -136,6 +438,33 @@
       "priority_score": 11,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43147177",
+      "title": "[Results of a multicenter, prospective, randomized study evaluating the efficacy and safety of Mexidol as an adjunct to standard therapy in elderly patients with moderate cognitive impairment of vascular origin].",
+      "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+      "date": "2026",
+      "pubmed_entry_date": "2026-12-07",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Comparative Study",
+        "English Abstract"
+      ],
+      "doi": "10.17116/jnevro202612611195",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147177/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "multicenter"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-09"
     },
     {
       "id": "43145911",
