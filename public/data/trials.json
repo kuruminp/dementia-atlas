@@ -1,12 +1,190 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-09T01:05:33+00:00",
+    "fetched_at": "2026-12-10T05:23:09+00:00",
     "verified_at": null,
     "source": "ClinicalTrials.gov",
     "description": "Official trial registration data; mechanical categorization."
   },
   "items": [
+    {
+      "id": "NCT07983508",
+      "title": "At-Home Virtual Reality Sing-Along Program for Individuals With Mild Cognitive Impairment",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "disease": "mci",
+      "topic": "other",
+      "interventions": [
+        "At Home Virtual Reality with DUET program",
+        "At Home with Virtual Reality Social Interaction Program",
+        "At Home with Virtual Reality Sing-Along Program"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07983508",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07918417",
+      "title": "Exercise in Alzheimer's Disease: Functional Biomarkers",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "biomarker",
+      "interventions": [
+        "High load",
+        "Moderate load",
+        "Healthy adults - High load",
+        "Healthy adults - Moderate load"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Spain"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07918417",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07721467",
+      "title": "Neuroplasticity Enhancement From Cognitive Training Reinforced by Psilocybin",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Psilocybin",
+        "Cognitive Training"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07721467",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07572565",
+      "title": "REPAIR Sleep Study",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "prevention",
+      "interventions": [
+        "REPAIR Sleep",
+        "Healthy Living"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07572565",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07169630",
+      "title": "PET Imaging of Phosphodiesterase-4 (PDE4) in Volunteers With Alzheimer Disease (AD) or Mild Cognitive Impairment (MCI)",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE1"
+      ],
+      "disease": "ad",
+      "topic": "imaging",
+      "interventions": [
+        "18F-PF974",
+        "18F-florbetaben"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07169630",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06847321",
+      "title": "Study of LHP588 in Subjects With P. Gingivalis-Positive Alzheimer's Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "LHP588",
+        "Placebo Drug"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06847321",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06098612",
+      "title": "PET Imaging Evaluation of [11C]SY08",
+      "status": "RECRUITING",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "disease": "dlb",
+      "topic": "imaging",
+      "interventions": [
+        "C11-SY08"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-09",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06098612",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
     {
       "id": "NCT07812337",
       "title": "Evaluation of a Decision-Support Tool for Blood Biomarker Testing for Alzheimer's Disease in Primary Care",
@@ -28,31 +206,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07812337",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07721467",
-      "title": "Neuroplasticity Enhancement From Cognitive Training Reinforced by Psilocybin",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "Psilocybin",
-        "Cognitive Training"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07721467",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -107,31 +260,6 @@
         "United Kingdom"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07234942",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07169630",
-      "title": "PET Imaging of Phosphodiesterase-4 (PDE4) in Volunteers With Alzheimer Disease (AD) or Mild Cognitive Impairment (MCI)",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "imaging",
-      "interventions": [
-        "18F-PF974",
-        "18F-florbetaben"
-      ],
-      "mechanism": "symptomatic",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07169630",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -2385,31 +2513,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07768592",
-      "title": "A Study to Evaluate Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of E2511 in Participants With Early Alzheimer's Disease (AD)",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "E2511",
-        "Donepezil"
-      ],
-      "mechanism": "other",
-      "updated": "2026-11-27",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Canada"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07768592",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07583251",
       "title": "Safety And Tolerability Of Gamma Glutamylcysteine (GGC) Oral Supplementation In MCI Patients",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -2521,30 +2624,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT06976203",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06938763",
-      "title": "Evaluation of the Safety, Tolerability, and Pharmacokinetics of J4 in Healthy Adults",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "J4"
-      ],
-      "mechanism": "other",
-      "updated": "2026-11-27",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Taiwan"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06938763",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -3866,30 +3945,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07672977",
-      "title": "Home-Based Closed-Loop Auditory Stimulation to Enhance Slow-Wave Activity in MCI Due to Alzheimer's Disease: A Proof-of-Concept Study",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "Closed-Loop Auditory Stimulation"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-11-13",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Spain"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07672977",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07659548",
       "title": "Home-based Monitoring & Enabled Medication Independence With New Digital Tools",
       "status": "NOT_YET_RECRUITING",
@@ -5102,58 +5157,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT03887481",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07260253",
-      "title": "Remotely-supervised Neuromodulation in PPA",
-      "status": "RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ftd",
-      "topic": "treatment",
-      "interventions": [
-        "Lexical Retrieval Cascade Treatment",
-        "Remotely Supervised Transcranial Direct Current Stimulation- Active",
-        "Remotely Supervised Transcranial Direct Current Stimulation - Sham"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-09-04",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07260253",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT05869669",
-      "title": "RewinD-LB - Clinical Study of Neflamapimod in Patients With Dementia With Lewy Bodies",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "dlb",
-      "topic": "other",
-      "interventions": [
-        "Neflamapimod"
-      ],
-      "mechanism": "other",
-      "updated": "2026-09-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Netherlands",
-        "United Kingdom",
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05869669",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     }

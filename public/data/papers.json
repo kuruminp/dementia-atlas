@@ -1,20 +1,227 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-09T01:05:33+00:00",
+    "fetched_at": "2026-12-10T05:23:09+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 575,
+    "archive_count": 584,
     "lookback_days": 14,
-    "newly_added": 14,
+    "newly_added": 9,
     "pending_pmids": [
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43160441",
+      "title": "Glucagon-like peptide-1 receptor agonists, sodium-glucose cotransporter-2 inhibitors and dementia risk in type 2 diabetes with kidney disease: A systematic review with exploratory meta-analysis.",
+      "journal": "Diabetes research and clinical practice",
+      "date": "2026-12-09",
+      "pubmed_entry_date": "2026-12-09",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.diabres.2026.113728",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160441/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43159560",
+      "title": "Diagnostic Accuracy of Combined Plasma p-tau217 and Aß42/40 for Alzheimer's Disease Pathology: A Systematic Review and Meta-Analysis.",
+      "journal": "Dementia and geriatric cognitive disorders",
+      "date": "2026-12-09",
+      "pubmed_entry_date": "2026-12-09",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1159/dem/aciag023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159560/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43158335",
+      "title": "Oral selfcare, oral hygiene, and treatment history in relation to cognitive decline and incident dementia risk: a 15-year longitudinal cohort study.",
+      "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+      "date": "2026-12-09",
+      "pubmed_entry_date": "2026-12-09",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1093/gerona/glag280",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158335/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43158142",
+      "title": "Neuropsychiatric symptom transitions after incident Alzheimer's disease and related dementias: A clinically interpretable multistate framework using NACC data.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-09",
+      "pubmed_entry_date": "2026-12-09",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261513312",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158142/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43156544",
+      "title": "Photobiomodulation for cognitive and functional outcomes in patients within the Alzheimer's disease continuum: a systematic review and meta-analysis.",
+      "journal": "Frontiers in neurology",
+      "date": "2026-11-24",
+      "pubmed_entry_date": "2026-12-09",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.3389/fneur.2026.1923726",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156544/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43154918",
+      "title": "Impact of a social assistive robot on loneliness, depression and wellbeing in nursing homes: A randomized clinical trial (WITHPEPPER).",
+      "journal": "Revista espanola de geriatria y gerontologia",
+      "date": "2026-12-08",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.regg.2026.101880",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154918/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43154829",
+      "title": "Development and Psychometric Evaluation of the Time- and Event-Based Prospective Memory Assessment in Older Adults With Mild Cognitive Impairment and Alzheimer's Disease.",
+      "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
+      "date": "2027-01",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/psyg.70253",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154829/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43154042",
+      "title": "Prognostic Tool for Survival Time in Nursing Home Residents With Dementia: A Swedish Nationwide Registry Study.",
+      "journal": "Journal of the American Medical Directors Association",
+      "date": "2026-12-08",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jamda.2026.106573",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154042/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43154028",
+      "title": "Do adult descendants of individuals with late-onset Alzheimer's dementia exhibit early brain alterations? A systematic review and meta-analysis.",
+      "journal": "Neurobiology of aging",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.neurobiolaging.2026.11.005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154028/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-10"
+    },
     {
       "id": "43152492",
       "title": "Meta-analysis of glucose metabolism across Alzheimer's, Parkinson's and ALS reveals distinct patterns of cortical hypometabolism versus subcortical hypermetabolism with disease-specific spatial signatures.",
@@ -96,6 +303,8 @@
       "topic": "treatment",
       "publication_types": [
         "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
         "Review"
       ],
       "doi": "10.1002/alz.72067",
