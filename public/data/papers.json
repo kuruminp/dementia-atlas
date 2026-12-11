@@ -1,20 +1,187 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-10T05:23:09+00:00",
+    "fetched_at": "2026-12-11T07:24:25+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 584,
+    "archive_count": 592,
     "lookback_days": 14,
-    "newly_added": 9,
+    "newly_added": 8,
     "pending_pmids": [
+      "33760564",
+      "29763097",
       "32134616",
       "23556151"
     ]
   },
   "items": [
+    {
+      "id": "43167069",
+      "title": "Phenotypic biological age assessment models for system aging network depiction and disease risk prediction: Chongqing Aging and Dementia Study.",
+      "journal": "Chinese medical journal",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1097/CM9.0000000000004399",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167069/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
+    {
+      "id": "43166171",
+      "title": "Blood pressure decline, recorded antihypertensive use and cognitive progression in the years before death: a NACC cohort study.",
+      "journal": "Archives of gerontology and geriatrics",
+      "date": "2026-12-10",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.archger.2026.106508",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166171/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
+    {
+      "id": "43163848",
+      "title": "Brain Uptake and Biodistribution of Nanoparticle-Formulated Amyloid-Directed and Other Brain-Targeted Agents in Preclinical Models of Alzheimer's Disease: A Systematic Review.",
+      "journal": "International journal of nanomedicine",
+      "date": "2026-12-05",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "doi": "10.2147/IJN.S559572",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163848/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
+    {
+      "id": "43161974",
+      "title": "The effects of outdoor versus indoor aerobic exercise on executive functions in older adults with mild cognitive impairment: A proof-of-concept randomized controlled trial.",
+      "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+      "date": "2026-12-09",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1093/gerona/glag276",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161974/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
+    {
+      "id": "43161930",
+      "title": "Molecular and neuropathological signatures of neuronal dysfunction in Alzheimer's disease.",
+      "journal": "Translational neurodegeneration",
+      "date": "2026-12-10",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40035-026-00603-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161930/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
+    {
+      "id": "43161924",
+      "title": "The effects of repetitive transcranial magnetic stimulation on executive functions in healthy and at-risk older adults: a systematic review and meta-analysis.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-09-12",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "doi": "10.1186/s13195-026-02186-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161924/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
+    {
+      "id": "43161870",
+      "title": "The role of inflammation in dementia using Mendelian Randomization: a systematic review.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-09-19",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "other",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "doi": "10.1186/s13195-026-02185-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161870/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
+    },
     {
       "id": "43160441",
       "title": "Glucagon-like peptide-1 receptor agonists, sodium-glucose cotransporter-2 inhibitors and dementia risk in type 2 diabetes with kidney disease: A systematic review with exploratory meta-analysis.",
@@ -1052,7 +1219,7 @@
     },
     {
       "id": "43139096",
-      "title": "Cognitive Benefits of Probiotics for Individuals with Mild Cognitive Impairment: A Systematic Review and Meta-Analysis of Clinical Trials.",
+      "title": "Cognitive benefits of probiotics for individuals with mild cognitive impairment: A systematic review and meta-analysis of clinical trials.",
       "journal": "Clinical nutrition ESPEN",
       "date": "2026-12-04",
       "pubmed_entry_date": "2026-12-04",
@@ -2604,6 +2771,31 @@
       "priority_score": 8,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-08"
+    },
+    {
+      "id": "43136501",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-04",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "doi": "10.1002/alz71965_009356",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136501/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-11"
     },
     {
       "id": "43136490",
