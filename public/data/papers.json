@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-11T07:24:25+00:00",
+    "fetched_at": "2026-12-12T07:20:41+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 592,
+    "archive_count": 603,
     "lookback_days": 14,
-    "newly_added": 8,
+    "newly_added": 11,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,237 @@
     ]
   },
   "items": [
+    {
+      "id": "43173125",
+      "title": "Parallel Trajectories of Cognition and Neuropsychiatric Symptom Phenotypes in Older Adults Without Dementia.",
+      "journal": "The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry",
+      "date": "2026-11-13",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jagp.2026.10.015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173125/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43172789",
+      "title": "Driving safety in dementia: An updated systematic review of crash risk and driving impairment.",
+      "journal": "Journal of safety research",
+      "date": "2026-09-04",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jsr.2026.08.018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172789/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43172077",
+      "title": "Circulating metabolites, dementia risk, and modifiable risk factors: a prospective cohort and Mendelian randomisation study.",
+      "journal": "EBioMedicine",
+      "date": "2026-12-11",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "vascular",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ebiom.2026.106599",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172077/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43171853",
+      "title": "Life-course socioeconomic disadvantage and incident dementia in China: a prospective CHARLS cohort study.",
+      "journal": "Maturitas",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.maturitas.2026.109211",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171853/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43169945",
+      "title": "High-intensity aerobic, resistance, and combined exercise to improve cognition in stroke or dementia: a systematic review with targeted meta-analysis.",
+      "journal": "PeerJ",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.7717/peerj.21991",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169945/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43169695",
+      "title": "The Gut Microbiome Composition of Individuals with Alzheimer Disease and Related Dementia: Implications for Sub-Saharan Africa: A Systematic Review.",
+      "journal": "The East African health research journal",
+      "date": "2026-11-04",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.24248/eahrj.v10i2.334",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169695/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43168488",
+      "title": "Genetic predisposition to self-reported neurocognitive impairment in people with HIV: A longitudinal study, 2013-2024.",
+      "journal": "HIV medicine",
+      "date": "2026-12-11",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/hiv.70377",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168488/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43167935",
+      "title": "Associations of Neuropsychiatric Symptom Transitions With Caregiver Burden and Depressive Symptoms in Late-Onset Dementia.",
+      "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
+      "date": "2027-01",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "doi": "10.1111/psyg.70255",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167935/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43167893",
+      "title": "Neuropsychiatric symptom networks in early- and late-onset Alzheimer's disease.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-10-23",
+      "pubmed_entry_date": "2026-12-11",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13195-026-02225-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167893/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
+    {
+      "id": "43167655",
+      "title": "An immersive multicomponent virtual reality intervention for cognitive and emotional health in community-dwelling older adults with mild cognitive impairment: a randomized controlled trial.",
+      "journal": "BMC geriatrics",
+      "date": "2026-09-21",
+      "pubmed_entry_date": "2026-12-10",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1186/s12877-026-08208-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167655/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
+    },
     {
       "id": "43167069",
       "title": "Phenotypic biological age assessment models for system aging network depiction and disease risk prediction: Chongqing Aging and Dementia Study.",
@@ -143,9 +374,8 @@
       "topic": "treatment",
       "publication_types": [
         "Journal Article",
-        "Systematic Review",
         "Meta-Analysis",
-        "Review"
+        "Systematic Review"
       ],
       "doi": "10.1186/s13195-026-02186-2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161924/",
@@ -168,8 +398,7 @@
       "topic": "pathology",
       "publication_types": [
         "Journal Article",
-        "Systematic Review",
-        "Review"
+        "Systematic Review"
       ],
       "doi": "10.1186/s13195-026-02185-3",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161870/",
@@ -508,6 +737,34 @@
       "priority_score": 9,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-09"
+    },
+    {
+      "id": "43150900",
+      "title": "Donanemab exposure-response including TRAILBLAZER-ALZ 6 and long-term off-treatment data from TRAILBLAZER-ALZ 2.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Clinical Trial, Phase I",
+        "Clinical Trial, Phase II",
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz.72066",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150900/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "multicenter"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-12"
     },
     {
       "id": "43149711",
@@ -1572,17 +1829,17 @@
       "disease": "ad",
       "topic": "biomarker",
       "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Clinical Trial, Phase II",
+        "Journal Article"
       ],
       "doi": "10.1002/alz71965_000408",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43137329/",
       "source": "PubMed",
       "research_type": "trial",
       "selection_signals": [
-        "rct"
+        "clinical_trial"
       ],
-      "priority_score": 10,
+      "priority_score": 8,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-08"
     },
