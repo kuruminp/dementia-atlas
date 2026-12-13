@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-12T07:20:41+00:00",
+    "fetched_at": "2026-12-13T05:46:44+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 603,
+    "archive_count": 606,
     "lookback_days": 14,
-    "newly_added": 11,
+    "newly_added": 3,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,75 @@
     ]
   },
   "items": [
+    {
+      "id": "43176217",
+      "title": "Osteoarthritis and Incident All-Cause Dementia: A Systematic Review and Meta-Analysis of Observational Studies.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-11-27",
+      "pubmed_entry_date": "2026-12-12",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.3390/ijms272310781",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176217/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-13"
+    },
+    {
+      "id": "43175454",
+      "title": "MotifMiner: A Retrospective Pilot Study of Traceable Regional EEG Characterisation in Alzheimer's Disease and Frontotemporal Dementia.",
+      "journal": "Journal of clinical medicine",
+      "date": "2026-12-03",
+      "pubmed_entry_date": "2026-12-12",
+      "disease": "ftd",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3390/jcm15239500",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175454/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-13"
+    },
+    {
+      "id": "43173602",
+      "title": "Effects of Functional Strength Training Added to Progressive Muscle Relaxation on Physical Performance in Informal Caregivers of People with Dementia: A Randomized Controlled Trial.",
+      "journal": "Healthcare (Basel, Switzerland)",
+      "date": "2026-11-25",
+      "pubmed_entry_date": "2026-12-12",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3390/healthcare14234068",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173602/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-13"
+    },
     {
       "id": "43173125",
       "title": "Parallel Trajectories of Cognition and Neuropsychiatric Symptom Phenotypes in Older Adults Without Dementia.",
