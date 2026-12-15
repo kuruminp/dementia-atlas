@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-14T05:24:18+00:00",
+    "fetched_at": "2026-12-15T11:47:11+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 613,
+    "archive_count": 801,
     "lookback_days": 14,
-    "newly_added": 7,
+    "newly_added": 188,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,4352 @@
     ]
   },
   "items": [
+    {
+      "id": "43186820",
+      "title": "Parental severe depression and offspring dementia risk: A prospective study in the UK Biobank.",
+      "journal": "Journal of affective disorders",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jad.2026.122867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186820/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43186185",
+      "title": "When Parents Have Dementia and Are Far Away-A Web-Based Chatbot for Overseas Adult Children: Randomized Waitlist-Controlled Trial and Acceptability Study.",
+      "journal": "JMIR aging",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.2196/87336",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186185/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185832",
+      "title": "Vision-Language Aware Latent Diffusion for Multimodal Brain Image Generation and Missing Modality Imputation in Alzheimer's Disease.",
+      "journal": "IEEE transactions on bio-medical engineering",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1109/TBME.2026.3763422",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185832/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185800",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010339",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185800/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185786",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009334",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185786/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185782",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010334",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185782/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185760",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185760/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185748",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009360",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185748/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185733",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010311",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185733/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185732",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009322",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185732/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185723",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007154",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185723/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185720",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009379",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185720/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185692",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185692/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185640",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010700",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185640/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185635",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005363",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185635/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185627",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006699",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185627/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185626",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009774",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185626/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185624",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010764",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185624/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185600",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009713",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185600/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185582",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003187",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185582/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185567",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185567/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185553",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004047",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185553/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185480",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001076",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185480/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185414",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008906",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185414/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185407",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008900",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185407/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185380",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008933",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185380/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185348",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004591",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185348/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185346",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005435",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185346/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185343",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185343/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185338",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005448",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185338/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185325",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008950",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185325/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185319",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003687",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185319/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185306",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003678",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185306/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185296",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005835",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185296/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185294",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185294/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185292",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004573",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185292/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185290",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006776",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185290/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185283",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003676",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185283/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185281",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185281/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185259",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002388",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185259/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185256",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001432",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185256/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185241",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185241/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185226",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185226/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185174",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009447",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185174/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185166",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008599",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185166/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185156",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003647",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185156/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185149",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009443",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185149/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185144",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003618",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185144/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185141",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004944",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185141/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185130",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007259",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185130/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185128",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005808",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185128/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185126",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004952",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185126/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185123",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185123/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185121",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002313",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185121/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185118",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005816",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185118/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185051",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009834",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185051/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185043",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185043/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185027",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008986",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185027/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185020",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009856",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185020/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185016",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010460",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185016/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185013",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185013/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43185010",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007292",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185010/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184990",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002804",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184990/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184989",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002828",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184989/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184936",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002809",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184936/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184917",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001505",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184917/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184638",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010864",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184638/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184635",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184635/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184595",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "vascular",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005561",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184595/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184593",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006412",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184593/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184592",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006354",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184592/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184590",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006325",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184590/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184579",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003732",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184579/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184560",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001191",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184560/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184525",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010936",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184525/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184514",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008610",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184514/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184508",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010914",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184508/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184507",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006891",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184507/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184502",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010933",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184502/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184496",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010931",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184496/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184471",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004689",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184471/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184457",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005518",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184457/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184452",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005521",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184452/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184381",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184381/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184377",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002412",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184377/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184361",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_000275",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184361/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184322",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009041",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184322/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184297",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002899",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184297/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184293",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003326",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184293/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184292",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003731",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184292/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184289",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004629",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184289/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184267",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009034",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184267/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184265",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002466",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184265/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184255",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010079",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184255/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184244",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007370",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184244/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184226",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009087",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184226/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184225",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004611",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184225/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184220",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010571",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184220/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184215",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009589",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184215/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184198",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005932",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184198/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184187",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002982",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184187/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184178",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002973",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184178/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184171",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001648",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184171/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184159",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_000794",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184159/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184158",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001655",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184158/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184144",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010968",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184144/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184142",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010137",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184142/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184139",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_011455",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184139/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184120",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184120/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184084",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009965",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184084/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184078",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006498",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184078/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184072",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184072/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184062",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002952",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184062/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184051",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005154",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184051/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43184045",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001603",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184045/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183991",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007341",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183991/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183989",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006446",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183989/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183972",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007363",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183972/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183965",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006443",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183965/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183964",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006466",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183964/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183963",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007369",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183963/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183942",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008668",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183942/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183933",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "vascular",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002162",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183933/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183915",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183915/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183894",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009188",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183894/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183878",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004784",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183878/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183858",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004792",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183858/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183848",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008704",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183848/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183837",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006503",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183837/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183830",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002567",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183830/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183823",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183823/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 13,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183816",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183816/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183800",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183800/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183793",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_011063",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183793/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183784",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006161",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183784/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183775",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010145",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183775/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183748",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "dlb",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003949",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183748/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183747",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006932",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183747/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183746",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003885",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183746/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183743",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006922",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183743/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183738",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183738/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183716",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002590",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183716/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183690",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002598",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183690/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183684",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ftd",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001228",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183684/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183656",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_000358",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183656/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183633",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010686",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183633/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183632",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010215",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183632/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183609",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009227",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183609/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183601",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007444",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183601/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183579",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010645",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183579/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183572",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_005254",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183572/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183546",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006144",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183546/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183545",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009208",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183545/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183533",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006198",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183533/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183529",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183529/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183524",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004384",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183524/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183516",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003925",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183516/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183494",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_006577",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183494/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183487",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003911",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183487/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183484",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003927",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183484/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183447",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008857",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183447/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183445",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_009642",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183445/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183439",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008812",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183439/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183429",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008846",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183429/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183423",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004441",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183423/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183420",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "vascular",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003159",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183420/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183416",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_000806",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183416/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183410",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004498",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183410/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183408",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003153",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183408/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183407",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008786",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183407/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183405",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ftd",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_008784",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183405/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183381",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003166",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183381/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183368",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002253",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183368/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183350",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004835",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183350/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183337",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_004822",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183337/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183329",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_007093",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183329/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183325",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_010271",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183325/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183310",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001377",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183310/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183308",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002667",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183308/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183297",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_003517",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183297/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183271",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002647",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183271/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183263",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001324",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183263/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183258",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_001379",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183258/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43183252",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71966_002666",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183252/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43182832",
+      "title": "Routine blood count and chemistry can predict Alzheimer's disease and Alzheimer's disease related dementias risk up to ten years ahead.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-14",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261515745",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182832/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43181914",
+      "title": "Astrocyte reactivity identifies p-tau217-positive individuals at elevated risk of cognitive decline across the Alzheimer's disease continuum.",
+      "journal": "Molecular neurodegeneration",
+      "date": "2026-09-21",
+      "pubmed_entry_date": "2026-12-13",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13024-026-00995-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181914/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43181814",
+      "title": "Knowledge and attitudes of nurses and nursing students about Alzheimer's disease: a systematic review and meta-analysis.",
+      "journal": "BMC nursing",
+      "date": "2026-09-23",
+      "pubmed_entry_date": "2026-12-13",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12912-026-05394-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181814/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
+    {
+      "id": "43181592",
+      "title": "Combined Single-Cell and Bulk Transcriptomic Analysis to Explore Peroxisome-Related Molecular Mechanisms in Alzheimer's Disease.",
+      "journal": "Journal of molecular neuroscience : MN",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-13",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1007/s12031-026-02633-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181592/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-15"
+    },
     {
       "id": "43179344",
       "title": "Post-Diagnostic Patient Journey in Mild Cognitive Impairment and Mild Dementia: A Systematic Review on Patients' and Caregivers' Needs, Preferences and Perspectives.",
@@ -253,7 +4599,8 @@
       "disease": "other",
       "topic": "diagnosis",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Systematic Review"
       ],
       "doi": "10.1016/j.jsr.2026.08.018",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172789/",
@@ -2688,8 +7035,7 @@
       "topic": "imaging",
       "publication_types": [
         "Journal Article",
-        "Systematic Review",
-        "Introductory Journal Article"
+        "Systematic Review"
       ],
       "doi": "10.1002/alz71965_005810",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43136840/",
