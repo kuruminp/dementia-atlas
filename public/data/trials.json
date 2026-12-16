@@ -1,12 +1,314 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-16T07:15:15+00:00",
+    "fetched_at": "2026-12-16T22:27:29+00:00",
     "verified_at": null,
     "source": "ClinicalTrials.gov",
     "description": "Official trial registration data; mechanical categorization."
   },
   "items": [
+    {
+      "id": "NCT07997873",
+      "title": "A Multi-Arm Trial of Photobiomodulation and Brainwave Music for Mild Cognitive Impairment(MCI)",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "mci",
+      "topic": "treatment",
+      "interventions": [
+        "Near-Infrared Photobiomodulation",
+        "Brainwave Music Therapy",
+        "Sham Near-Infrared Stimulation"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "China"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07997873",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07997457",
+      "title": "Collective Engagement for Alzheimer's Stop and Enhance (CEASE) Program for Older Black/African American Women",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Collective Engagement for Alzheimer's: Stop and Enhance (CEASE) program"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07997457",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07708675",
+      "title": "Robotic-Enabled Microsurgical Intervention for Neurodegenerative Disease - EU",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "Symani Surgical System"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [],
+      "url": "https://clinicaltrials.gov/study/NCT07708675",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07554872",
+      "title": "Study of Neural Stem Cell-Derived Exosomes in Moderate-to-Severe Early-Onset Alzheimer's Disease",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "PHASE1"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Neural Stem Cell-Derived Exosomes"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "China"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07554872",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07216716",
+      "title": "Evaluating the Effectiveness of the Health App Recommendation Tool",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Health App Recommendation Tool (HART)"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07216716",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07214727",
+      "title": "A Study to Evaluate ALN-5288 in Patients With Alzheimer's Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE1"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "ALN-5288"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Canada",
+        "Netherlands",
+        "Spain",
+        "United Kingdom"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07214727",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07178210",
+      "title": "Robotic-Enabled Microsurgical Intervention for Neurodegenerative Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "Symani Surgical System"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07178210",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06402838",
+      "title": "A Study to Evaluate the Safety and Biomarker Effects of RO7269162 in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease (AD)",
+      "status": "COMPLETED",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "biomarker",
+      "interventions": [
+        "RO7269162"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Chile",
+        "Denmark",
+        "France",
+        "Germany",
+        "Italy",
+        "Poland",
+        "South Korea",
+        "Spain",
+        "United Kingdom"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06402838",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06365645",
+      "title": "Feasibility & Acceptability of App-based Cognitive Behavioral Therapy for Postpartum Depression Prevention",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "other",
+      "topic": "treatment",
+      "interventions": [
+        "M.Bapp",
+        "App-based parenting education"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06365645",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT04902703",
+      "title": "Phase II Trial to Evaluate Safety and Efficacy of GM-CSF/Sargramostim in Alzheimer's Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "Sargramostim",
+        "Saline - placebo comparator"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT04902703",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT04838301",
+      "title": "Allopregnanolone Regenerative Therapeutic for Mild Alzheimer's Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "Allopregnanolone"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT04838301",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT01606488",
+      "title": "Effects of Brain Beta-Amyloid on Postoperative Cognition",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE4"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "Florbetapir F 18 (18F-AV-45)",
+        "no intervention"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-16",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT01606488",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
     {
       "id": "NCT07943741",
       "title": "Ketamine for Treatment of Alzheimers Disease Related Depression",
@@ -2045,30 +2347,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07976761",
-      "title": "Traditional Chinese Medicine Formula for Alzheimer's Disease: Investigator-Initiated Trial",
-      "status": "RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "treatment",
-      "interventions": [
-        "Traditional Chinese Medicine Formulation"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-04",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07976761",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07976423",
       "title": "Safety of Umbilical Cord Stem Cells Given Into a Vein, Through the Nose, or Both in Adults With Mild Alzheimer's Disease",
       "status": "NOT_YET_RECRUITING",
@@ -2168,34 +2446,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07843459",
-      "title": "A Study of LY4560736 in Healthy Participants and Participants With Alzheimer's Disease (AD)",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "LY4560736",
-        "Florbetapir F18",
-        "Florbetaben F 18"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-04",
-      "has_japan_site": true,
-      "japan_recruiting": true,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China",
-        "Japan",
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07843459",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07841145",
       "title": "The Efficacy of HD-tDCS-Augmented Step Training in Older Adults With Mild Dementia",
       "status": "RECRUITING",
@@ -2246,34 +2496,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07787182",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07787169",
-      "title": "A Master Protocol Studying Multiple Amyloid-Targeting Therapies in Healthy Participants and Participants With Alzheimer's Disease",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "LY4405094",
-        "Florbetapir F18",
-        "Florbetaben F 18"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-04",
-      "has_japan_site": true,
-      "japan_recruiting": true,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China",
-        "Japan",
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07787169",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -2522,56 +2744,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07963462",
-      "title": "Brief Title: Study of 50561Tablets in Patients With Mild or Moderate Alzheimer's Disease",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "50561 16mg",
-        "50561 32mg",
-        "50561 Placebo"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07963462",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07960329",
-      "title": "Feasibility of a Psychocorporal Relaxation Program in Older Adults With Neurodegenerative Diseases and Behavioral Symptoms (REMEND-CO)",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "Structured Psychocorporal Relaxation Program"
-      ],
-      "mechanism": "symptomatic",
-      "updated": "2026-12-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "France"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07960329",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07933367",
       "title": "Tailored Education for Aging and Cognitive Health: A Health Behavior Change Intervention for Midlife Adults at Risk for Alzheimer's Disease and Related Dementias",
       "status": "NOT_YET_RECRUITING",
@@ -2593,31 +2765,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07933367",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07889349",
-      "title": "A Study to Evaluate the Safety, Tolerability and Pharmacokinetics of SHR 3201 Injection in Healthy Participants",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "SHR 3201 Injection",
-        "SHR 3201 Placebo."
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07889349",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -2697,30 +2844,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT06418971",
-      "title": "Testing & Refinement of CarePair: An Assessment and Referral Platform to Support Family Caregivers of Alzheimer's Disease and Related Dementias.",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "care",
-      "interventions": [
-        "CarePair"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06418971",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT05606341",
       "title": "Innate Immunity Stimulation Via TLR9 in Early AD",
       "status": "RECRUITING",
@@ -2741,30 +2864,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05606341",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT04661280",
-      "title": "Donepezil Versus Non-drug Treatment in Alzheimer's Disease.",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "disease": "ad",
-      "topic": "treatment",
-      "interventions": [
-        "Donepezil"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "France"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT04661280",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -2816,30 +2915,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT04100057",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT03821857",
-      "title": "Sex-Specific Effects of Endocrine Disruption on Aging and Alzheimer's Disease",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE4"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "18-F-Flortaucipir"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-03",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT03821857",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -4394,55 +4469,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07866768",
-      "title": "CMN LIFU for Enhanced Amyloid Reduction (CLEAR Study)",
-      "status": "RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "ATTN201 Focused Ultrasound to the CMN",
-        "ATTN201 Unfocused Ultrasound"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-11-18",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07866768",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07836114",
-      "title": "Virtual Outreach and Individualized Coaching Extension",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "mci",
-      "topic": "other",
-      "interventions": [
-        "Virtual Outreach and Individualized Coaching Extension"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-11-18",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07836114",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT04583215",
       "title": "Enhancing Frontal Lobes Plasticity in Mild Cognitive Impairment",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -5138,30 +5164,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT04046991",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06563453",
-      "title": "Implication of Cognitive Reserve in Non-pharmacological Intervention Outcomes",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "dlb",
-      "topic": "treatment",
-      "interventions": [
-        "transcranial alternating current stimulation"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-10-16",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Czechia"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06563453",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     }

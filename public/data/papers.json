@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-16T07:15:15+00:00",
+    "fetched_at": "2026-12-16T22:27:29+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 804,
+    "archive_count": 817,
     "lookback_days": 14,
-    "newly_added": 3,
+    "newly_added": 13,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,301 @@
     ]
   },
   "items": [
+    {
+      "id": "43196344",
+      "title": "Exercise interventions and cognitive outcomes in dementia: A systematic review of randomized controlled trials.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1177/13872877261511201",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196344/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43196272",
+      "title": "EEG power and connectivity in Alzheimer's and Parkinson's diseases: Parallel observations from independent public datasets.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261515294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196272/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43196258",
+      "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1177/13872877261515115",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196258/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43196249",
+      "title": "Evaluating dementia risk reduction in the mindfulness-based blood pressure reduction randomized controlled trial using the LIBRA Index.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261515746",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196249/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43195520",
+      "title": "Subject-wise validation for trustworthy AI: an explainable transfer learning framework for Alzheimer's disease classification.",
+      "journal": "Frontiers in neuroscience",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fnins.2026.1970598",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195520/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43195172",
+      "title": "Computerized olfactory adaptive training improves Clinical Dementia Rating in prodromal-to-early Alzheimer's disease: a randomized phase 2b trial.",
+      "journal": "Alzheimer's & dementia (New York, N. Y.)",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/trc2.70361",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195172/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43194435",
+      "title": "Deriving harmonized global cognitive scores in the Dementia Risk Prediction Project: An application of multiple group item response theory alignment.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261507950",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194435/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43194388",
+      "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261515139",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43194190",
+      "title": "Integrated postmortem brain transcriptomics identifies a five-gene Alzheimer's disease-associated signature with a reproducible whole-blood CEBPB correlate.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-09-23",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13195-026-02209-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194190/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43194189",
+      "title": "Transcriptomic and proteomic sex differences in the Alzheimer's cortex are large but do not scale with pathology.",
+      "journal": "Acta neuropathologica communications",
+      "date": "2026-09-25",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s40478-026-02434-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194189/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43193943",
+      "title": "Endoscopic swallowing patterns associated with Alzheimer's disease and related dementias in geriatric inpatients with oropharyngeal dysphagia: a retrospective cohort study.",
+      "journal": "BMC geriatrics",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-15",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12877-026-08832-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193943/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43193915",
+      "title": "Associations of metformin-based antidiabetic combinations and Alzheimer's disease onset: a retrospective EHR cohort study.",
+      "journal": "BMC neurology",
+      "date": "2026-09-26",
+      "pubmed_entry_date": "2026-12-15",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12883-026-05392-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193915/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-17"
+    },
+    {
+      "id": "43193628",
+      "title": "Fusing depth and breadth in plasma proteomics to scale deep Alzheimer's phenotyping to global cohorts.",
+      "journal": "Nature aging",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-15",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s43587-026-01280-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193628/",
+      "source": "PubMed",
+      "research_type": "discovery",
+      "selection_signals": [
+        "discovery",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-17"
+    },
     {
       "id": "43191038",
       "title": "Machine learning and single-nucleus transcriptomics identify cell-type-specific expression alterations of a neuroinflammatory gene triad in Alzheimer's disease.",
