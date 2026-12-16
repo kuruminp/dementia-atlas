@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-15T11:47:11+00:00",
+    "fetched_at": "2026-12-16T07:15:15+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 801,
+    "archive_count": 804,
     "lookback_days": 14,
-    "newly_added": 188,
+    "newly_added": 3,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,73 @@
     ]
   },
   "items": [
+    {
+      "id": "43191038",
+      "title": "Machine learning and single-nucleus transcriptomics identify cell-type-specific expression alterations of a neuroinflammatory gene triad in Alzheimer's disease.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-15",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/13872877261517378",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191038/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-16"
+    },
+    {
+      "id": "43190912",
+      "title": "Association between outdoor air pollution and Alzheimer's disease: a systematic review.",
+      "journal": "Environmental science and pollution research international",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-15",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1007/s11356-026-38505-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190912/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-16"
+    },
+    {
+      "id": "43189410",
+      "title": "Effects of literacy training in adulthood on executive function and episodic memory: a non-randomized single-blinded controlled trial in low-educated adults.",
+      "journal": "Alzheimer's & dementia (New York, N. Y.)",
+      "date": "2026-12-13",
+      "pubmed_entry_date": "2026-12-15",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/trc2.70353",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189410/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-16"
+    },
     {
       "id": "43186820",
       "title": "Parental severe depression and offspring dementia risk: A prospective study in the UK Biobank.",
@@ -4508,6 +4575,8 @@
       "topic": "other",
       "publication_types": [
         "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
         "Review"
       ],
       "doi": "10.3390/ijms272310781",
@@ -5651,7 +5720,7 @@
     },
     {
       "id": "43147177",
-      "title": "[Results of a multicenter, prospective, randomized study evaluating the efficacy and safety of Mexidol as an adjunct to standard therapy in elderly patients with moderate cognitive impairment of vascular origin].",
+      "title": "Results of a multicenter, prospective, randomized study evaluating the efficacy and safety of Mexidol as an adjunct to standard therapy in elderly patients with moderate cognitive impairment of vascular origin.",
       "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
       "date": "2026",
       "pubmed_entry_date": "2026-12-07",
