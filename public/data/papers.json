@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-16T22:27:29+00:00",
+    "fetched_at": "2026-12-17T19:29:05+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 817,
+    "archive_count": 837,
     "lookback_days": 14,
-    "newly_added": 13,
+    "newly_added": 20,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,471 @@
     ]
   },
   "items": [
+    {
+      "id": "43202311",
+      "title": "A Randomized Controlled Trial of Prazosin for Disruptive Agitation in Alzheimer's Disease: PEACE-AD.",
+      "journal": "The American journal of geriatric psychiatry. Open science, education, and practice",
+      "date": "2026-05-20",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.osep.2026.05.001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202311/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "multicenter"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43202038",
+      "title": "Systematic review and meta-analysis of acupuncture on cognitive function, activities of daily living and adverse reactions in patients with Alzheimer's disease.",
+      "journal": "Frontiers in neurology",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fneur.2026.1914268",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202038/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201893",
+      "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+      "journal": "Cureus",
+      "date": "2026-11-15",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.7759/cureus.119718",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201740",
+      "title": "Montelukast effects in dementia: Results of a randomized placebo controlled phase 2A trial.",
+      "journal": "Alzheimer's & dementia (New York, N. Y.)",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/trc2.70354",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201740/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201443",
+      "title": "Effects of dance-based interventions on cognitive function in older adults with mild cognitive impairment: a systematic review and meta-analysis.",
+      "journal": "Frontiers in psychology",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fpsyg.2026.2013899",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201443/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201432",
+      "title": "Caregiver preparedness assessment instruments for Alzheimer's disease and related dementias: a systematic review.",
+      "journal": "Frontiers in aging neuroscience",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fnagi.2026.1965977",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201432/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201410",
+      "title": "NeuroBridge: bridging multi-task MRI knowledge for neurodegenerative disease diagnosis.",
+      "journal": "Frontiers in artificial intelligence",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/frai.2026.1963953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201410/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201376",
+      "title": "MASLD and risk of Alzheimer's disease and vascular dementia: a systematic review and meta-analysis of cohort studies.",
+      "journal": "Frontiers in aging neuroscience",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "vascular",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fnagi.2026.1846563",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201376/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201354",
+      "title": "Beyond single sleep measures: associations of multidimensional sleep phenotypes with longitudinal cognitive trajectories in middle-aged and older Chinese adults.",
+      "journal": "Frontiers in aging",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fragi.2026.2005525",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201354/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43201006",
+      "title": "Association between insomnia and cognitive impairment in cerebral small vessel disease: a systematic review and meta-analysis.",
+      "journal": "Frontiers in neurology",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "vascular",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fneur.2026.1877460",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201006/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43200996",
+      "title": "Risk factors and prediction model construction of vascular dementia in patients with ischemic stroke.",
+      "journal": "Frontiers in neurology",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "vascular",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fneur.2026.1837398",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200996/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43200932",
+      "title": "Sundowning in people with dementia: a systematic review and meta-analysis of prevalence and associated factors.",
+      "journal": "Frontiers in neurology",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fneur.2026.2025465",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200932/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43200620",
+      "title": "Effects of Gallic Acid on Cognition and Biomarkers in Neurodegeneration: A Systematic Review and Meta-Analysis of Preclinical Studies.",
+      "journal": "Molecular nutrition & food research",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1002/mnfr.70656",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200620/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43200454",
+      "title": "Effect of physical exercise on cognitive outcomes in patients with subjective cognitive decline: A systematic review.",
+      "journal": "Journal of bodywork and movement therapies",
+      "date": "2026-07-10",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.jbmt.2026.07.016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200454/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43200102",
+      "title": "Comparative effectiveness of different non-invasive brain stimulation and lifestyle interventions on cognitive function in patients with Alzheimer's disease or mild cognitive impairment: a systematic review and network meta-analysis.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-09-25",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1186/s13195-026-02213-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200102/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43198620",
+      "title": "Self-rated health and physician-diagnosed multimorbidity related to cognitive decline and dementia: findings from four prospective studies.",
+      "journal": "Journal of clinical epidemiology",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jclinepi.2026.112626",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198620/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43198266",
+      "title": "Efficacy and Safety of Treatments for Agitation in Cognitive Impairment: A Network Meta-Analysis.",
+      "journal": "Journal of the American Medical Directors Association",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.jamda.2026.106606",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198266/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43198242",
+      "title": "The effects of lifestyle interventions on cognitive function and sleep in older adults at different stages of cognitive impairment: A Bayesian network meta-analysis.",
+      "journal": "Maturitas",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.maturitas.2026.109216",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198242/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43198217",
+      "title": "Association of a serum N-glycan biomarker with cognitive decline in APOE4 carriers: a retrospective cohort study.",
+      "journal": "EBioMedicine",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.ebiom.2026.106615",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198217/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
+    {
+      "id": "43197428",
+      "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+      "journal": "JAMA cardiology",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-16",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1001/jamacardio.2026.5721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197428/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-18"
+    },
     {
       "id": "43196344",
       "title": "Exercise interventions and cognitive outcomes in dementia: A systematic review of randomized controlled trials.",
@@ -4780,7 +5245,8 @@
       "disease": "ad",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial"
       ],
       "doi": "10.1177/15333175261516769",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43179159/",
@@ -4825,7 +5291,8 @@
       "topic": "treatment",
       "publication_types": [
         "Journal Article",
-        "Systematic Review"
+        "Systematic Review",
+        "Meta-Analysis"
       ],
       "doi": "10.3389/fpubh.2026.1978306",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178171/",
