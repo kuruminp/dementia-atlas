@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-18T19:23:41+00:00",
+    "fetched_at": "2026-12-19T18:58:43+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1012,
+    "archive_count": 1035,
     "lookback_days": 14,
-    "newly_added": 175,
+    "newly_added": 23,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -17,6 +17,513 @@
     ]
   },
   "items": [
+    {
+      "id": "43212449",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_009700",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212449/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43212417",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_009446",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212417/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43212373",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_000674",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212373/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211448",
+      "title": "TiGRU: A dual-modal longitudinal model for cognitive impairment detection using autobiographical memory.",
+      "journal": "Artificial intelligence in medicine",
+      "date": "2026-12-14",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "mci",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.artmed.2026.103598",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211448/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211108",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_004986",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211108/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211104",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_007262",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211104/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211075",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_005158",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211075/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211066",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_010928",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211066/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211058",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_001893",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211058/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43211034",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_002090",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211034/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210508",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_009980",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210508/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210506",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase I"
+      ],
+      "doi": "10.1002/alz71968_010724",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210506/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210497",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_010852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210497/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210473",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_004991",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210473/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210469",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ftd",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_005717",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210469/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210465",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_009490",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210465/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210464",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_009053",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210464/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210454",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_005394",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210454/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210438",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "ftd",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz71968_003673",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210438/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210425",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_002837",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210425/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210398",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "dlb",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_002075",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210398/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43210397",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-18",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.1002/alz71968_000855",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210397/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
+    },
     {
       "id": "43210048",
       "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
@@ -2673,7 +3180,8 @@
       "topic": "imaging",
       "publication_types": [
         "Journal Article",
-        "Systematic Review"
+        "Systematic Review",
+        "Meta-Analysis"
       ],
       "doi": "10.3389/fneur.2026.1877460",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43201006/",
@@ -2720,7 +3228,8 @@
       "topic": "other",
       "publication_types": [
         "Journal Article",
-        "Systematic Review"
+        "Systematic Review",
+        "Meta-Analysis"
       ],
       "doi": "10.3389/fneur.2026.2025465",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200932/",
@@ -2769,6 +3278,7 @@
       "topic": "treatment",
       "publication_types": [
         "Journal Article",
+        "Systematic Review",
         "Review"
       ],
       "doi": "10.1016/j.jbmt.2026.07.016",
@@ -9993,6 +10503,30 @@
       "priority_score": 9,
       "journal_tiebreak": 0,
       "selected_on": "2026-12-10"
+    },
+    {
+      "id": "43154051",
+      "title": "The association between remnant cholesterol levels and cognitive impairment and dementia: evidence from epidemiological studies.",
+      "journal": "Atherosclerosis",
+      "date": "2026-11-19",
+      "pubmed_entry_date": "2026-12-08",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "doi": "10.1016/j.atherosclerosis.2026.121963",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154051/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-20"
     },
     {
       "id": "43154042",
