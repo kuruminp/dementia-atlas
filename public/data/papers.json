@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-20T18:58:41+00:00",
+    "fetched_at": "2026-12-21T22:19:12+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1061,
+    "archive_count": 1260,
     "lookback_days": 14,
-    "newly_added": 26,
+    "newly_added": 199,
     "pending_pmids": [
       "33760564",
       "29763097",
@@ -40,18 +40,18 @@
       "selected_on": "2026-12-21"
     },
     {
-      "id": "43216201",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-19",
-      "disease": "other",
-      "topic": "care",
+      "id": "43215956",
+      "title": "Sex‐specific Multimorbidity Patterns Identified by Latent Class Analysis in the UK Alzheimer’s Disease Research Center Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
       "publication_types": [
         "Journal Article"
       ],
-      "doi": "10.1002/alz71968_002891",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216201/",
+      "doi": "10.1002/alz71970_003116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215956/",
       "source": "PubMed",
       "research_type": "cohort",
       "selection_signals": [
@@ -59,8 +59,3430 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
-      "selected_on": "2026-12-21"
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215951",
+      "title": "Bidirectional Associations Between Hospital‐treated Infections and Cognitive Function in Older Adults.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002638",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215951/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215934",
+      "title": "Fine Particulate Matter Exposure and Cognitive Decline in Six U.S. Metropolitan Areas: The Multi‐ethnic Study of Atherosclerosis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001172",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215934/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215929",
+      "title": "Modifiable Risk Factors and 10‐year Dementia Incidence: Evidence from the Health and Retirement Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009729",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215929/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215927",
+      "title": "Reporting on the UK Biobank Brain Health Study Pilot and its Opportunity for Enhancing Neurodegenerative Disease Research.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009915",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215927/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215904",
+      "title": "The Incidence of Dementia in the Sydney Memory and Aging Study; An Australian Population‐based Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006456",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215904/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215897",
+      "title": "Predictors of Mild Cognitive Impairment with and Without Memory Impairment Across the United States, Mexico, and India.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006676",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215897/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215893",
+      "title": "Development and Evaluation of a Population‐based Risk Prediction Score for Alzheimer's Disease and Related Dementias.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_008869",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215893/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215891",
+      "title": "EMR and MyChart Outreach for Targeted Recruitment in an MCI/mild AD ADRC Clinical Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005777",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215891/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215887",
+      "title": "Educational Level Influences Modifiable Dementia Risk Factors in a Real‐world Brazilian Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006619",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215887/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215876",
+      "title": "Physical Activity Domains and Cognition in Elderly: Evidence from a Rural Cohort (SMRUTHI‐India).",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215876/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215870",
+      "title": "Low Frequency of Dementia with Lewy Body in Colombia ‐ Follow‐up of the Latin American Experience.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "dlb",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006875",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215870/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215867",
+      "title": "Pulse Pressure, Threshold Effects, and Cognitive Impairment in Diverse Regional and Ethnic Populations.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005128",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215867/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215861",
+      "title": "Multilingualism and Risk of Prevalent MCI and Dementia in India.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000887",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215861/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215859",
+      "title": "Long‐term Interaction Between Depressive Symptoms and Cognitive Function in Multi‐regional Middle‐aged Individuals.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002906",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215859/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215852",
+      "title": "Intergenerational Effects of Socioeconomic Status on Cognition: The Mediating Role of Epigenetic Clock Measures of Biological Age.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003710",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215852/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215850",
+      "title": "Multi‐hub Sheaf‐ML: Integrating Domain‐specific Biomarker Indices in Early Detection of Alzheimer's Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215850/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215840",
+      "title": "Cross‐walking Proxy Reports and Direct Episodic Memory Assessments to Reduce Selective Attrition in Dementia Studies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001532",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215840/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215836",
+      "title": "Systematic Review and Meta‐analysis of The Effect of Playing Rugby on Cognitive Function: Implications for Late‐life Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002634",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215836/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215834",
+      "title": "Associations Between Plant‐based Diets and Dementia Incidence: Longitudinal Analysis of the EPIC‐Norfolk Study in the United Kingdom.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003189",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215834/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215832",
+      "title": "Emotional Wellbeing and its Association with Dementia Incidence.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001799",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215832/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215825",
+      "title": "Association of Domestic Water Hardness with Vascular Dementia and the Mediating Role of Plasma Proteomics Biomarkers.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "vascular",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215825/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215818",
+      "title": "Multisensory Difficulties and Cognitive Impairment.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215818/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215817",
+      "title": "Associations Between Sleep Clusters and Structural Brain Metrics: Results from the Sleep and Dementia Consortium.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000660",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215817/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215810",
+      "title": "Clinically Diagnosed Reactivation of Herpesvirus Infections and Subsequent Dementia Risk: A Cohort Study in the UK Biobank.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010162",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215810/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215806",
+      "title": "The Impact of Frailty and Sex on Polypharmacy in Older Adults with and without Neurodegenerative Disease: A COMPASS‐ND Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010202",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215806/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215791",
+      "title": "Lower Baseline Pulmonary Function Preferentially Increases Risk for Non‐Alzheimer’s Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010685",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215791/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215790",
+      "title": "Neurocognitive, Biomarker, and Health Outcomes in Those at Risk for Alzheimer’s Disease Symptoms: ANCHOR‐AD Study Design.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009036",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215790/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215788",
+      "title": "Recruitment and Feasibility of AD Blood and Pet Biomarkers Collection in an Aging Population‐based Cohort: Barriers and Strategies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010220",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215788/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215785",
+      "title": "Cross‐cohort Harmonisation of Cognitive Scores and Dementia Diagnosis in COSMIC: Progress and Challenges.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009499",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215785/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215777",
+      "title": "Digital Health Readiness as a Determinant of Pharmacologic Dementia Risk Management: Introducing the DRIPP Model.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215777/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215775",
+      "title": "Neighborhood Deprivation and The Risk of Young‐onset Dementia and Its Subtypes: An Analysis of The All of Us Research Program.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006749",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215775/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215771",
+      "title": "Real‐world Evidence on GLP‐1 Receptor Agonist Use and Mortality in Patients with Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215771/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215765",
+      "title": "The Caribbean American Dementia and Aging Study: Population‐based Evidence on Cognitive Aging in Caribbean Hispanics.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_008955",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215765/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215757",
+      "title": "Hypertension and Dementia Risk Across Populations: A Systematic Review and Meta‐Analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005462",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215757/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215751",
+      "title": "Physical Activity is Associated with Trajectories of Blood‐based Biomarkers of Neurodegeneration: Findings from the Rhineland Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215751/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215750",
+      "title": "Socioeconomic Status Modifies the Association Between Alzheimer’s Disease Pathology and Cognitive Impairment.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007409",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215750/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215748",
+      "title": "Cross‐Sectional Associations Between Cardiometabolic and Nutritional Biomarkers and Cognitive Impairment in a Pacific Islander Population.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215748/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215741",
+      "title": "COVID‐19 Diagnosis and Incident Dementia Stratified by COVID‐19 Vaccine Status: Findings from a National U.S. Older Adult Sample.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006306",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215741/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215734",
+      "title": "Racial/Ethnic and Sex‐Specific Mechanisms of Obstructive Sleep Apnea and Alzheimer’s Disease Risk.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006796",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215734/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215733",
+      "title": "Hormone Replacement Therapy is Associated with Lower Odds of LATE‐NC, a Common Cause of Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006380",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215733/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215731",
+      "title": "Associations of Daily Cannabis Use with Dementia, Psychiatric Disorders and Brain Functional Phenotypes: A Large Prospective Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007407",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215731/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215726",
+      "title": "Data Structure and Characteristics of The Asian Cohort for Alzheimer’s Disease (ACAD) Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005683",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215726/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215719",
+      "title": "Impact of Physical and Dietary Interventions on Alzheimer's Disease Progression: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215719/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215716",
+      "title": "Cognitive Function Predicts Subsequent Sleep Quality but Not Vice Versa Among Older Adults in India.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005893",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215716/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215711",
+      "title": "Multimorbidity Across the Lifespan and Life Expectancy in Alzheimer’s Disease: A Population‐based Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003912",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215711/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215710",
+      "title": "Tuberculosis and Risk of Alzheimer's Disease and Other Dementias: Systematic Review and Meta‐analysis of Observational Studies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002881",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215710/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215706",
+      "title": "Equality in Hearing Aid Access for Dementia Prevention: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003960",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215706/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215700",
+      "title": "Insights into Alzheimer’s Disease and Dementia Care Across the United States.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005205",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215700/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215699",
+      "title": "Redefining the Implications of Sleep Complaints from Midlife to Late Life on Long‐term Cognitive Trajectories Across the US and the UK.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003915",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215699/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215697",
+      "title": "Early‐, Mid‐, and Late‐life Dementia Risk Factors Associated with Subjective Cognitive Decline in a U.S. Population Based Sample.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005697",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215697/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215693",
+      "title": "Association of Self‐reported Hearing Loss and Tinnitus with Brain Structure and Cognitive Function: A Population‐based cross‐sectional Sub‐cohort Analysis from the Study of Health in Pomerania (SHIP).",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215693/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215683",
+      "title": "Oral Health Status as a Modifiable Risk Factor for Alzheimer’s Disease and Related Dementia: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004347",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215683/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215678",
+      "title": "Helicobacter Pylori, Herpes Simplex Virus‐1, Varicella‐Zoster Virus and Dementia Incidence in the UK‐Based EPIC‐Norfolk Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215678/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215672",
+      "title": "Cognitive Risk in the Canadian Longitudinal Study on Aging: A Comparison of Three Risk Scores.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215672/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215666",
+      "title": "Self‐rated Health and Physician‐diagnosed Multimorbidity in Relation to Cognitive Decline and Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002871",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215666/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215652",
+      "title": "The Association Between Annual Wellness Visit and the Cognitive Function Trajectories: Analysis of the NHATS and Medicare Linkage Data.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001081",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215652/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215638",
+      "title": "Association of High‐sensitivity Cardiac Troponin I with Dementia Risk in Individuals with and without Type 2 Diabetes.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010877",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215638/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215624",
+      "title": "Earlier Menopause Exacerbates Associations Between APOEε4 and Alzheimer’s Disease Risk.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215624/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215622",
+      "title": "Prospective Associations of Salivary Cortisol with Cognitive Decline and Alzheimer’s Disease in Older Adults.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009680",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215622/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215608",
+      "title": "Associations Between History of Heart Failure and Cognitive Decline: The Framingham Heart Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009206",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215608/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215605",
+      "title": "Establishing A Dementia Prevention Framework in Rural India: The Smruthi Cohort's Baseline View.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009662",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215605/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215599",
+      "title": "Exposure to Pesticides and Dementia Risk: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009664",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215599/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215595",
+      "title": "Setting Population‐based Blood Pressure Guidelines for Alzheimer's Disease and Related Dementia Study Participants in American Samoa.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007257",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215595/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215594",
+      "title": "Cardiovacular Health and Life Expectancy with and Without Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_008789",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215594/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215590",
+      "title": "Longitudinal Associations Between Allostatic Load, Neighborhood Stressors, and Cognitive Function in Midlife and Older Black Americans.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007269",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215590/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215567",
+      "title": "Depressive Symptom and Dementia: Trajectory Phenotyping and Machine Learning Survival Modeling in a National Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006112",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215567/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215557",
+      "title": "Long‐term Risk of New‐onset Dementia Following Covid‐19 Among Adults Aged ≥50 Years.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001918",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215557/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215556",
+      "title": "Baseline Underdiagnosed Hypertension Predicts Cognitive Decline in Nigerian Africa Cohorts but Not in Black American Cohorts.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006178",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215556/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215552",
+      "title": "Risk Disclosure Practices in Individuals with Clinical Prodromal Features of Neurodegenerative Disease: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215552/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215546",
+      "title": "Unlocking the Potential of Electronic Health Records for Dementia Research: Insights from the Clinical Record Interactive Search (CRIS) Platform.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000800",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215546/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215543",
+      "title": "Trajectories of Physical Activity During Mid‐ To Late‐life and Cognitive Impairment in Persons with Prediabetes or Type 2 Diabetes.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005082",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215543/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215540",
+      "title": "Wildfire Smoke Exposure and Incident Dementia in Southern California, 2009–2023.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006166",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215540/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215537",
+      "title": "Clinical and Sociodemographic Factors Associated with Underlying Dementia in Treatment‐resistant Late‐life Depression.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004182",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215537/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215536",
+      "title": "Traumatic Brain Injury, Educational Attainment, and Dementia Risk: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001722",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215536/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215523",
+      "title": "Cohort Study on The Risk of Suicidal Ideation and Self‐harm in People with Dementia and MCI.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009931",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215523/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215511",
+      "title": "Survival Random Forest Based Prediction of Dementia Using Complete Blood Count with Differential Measures in the Framingham Heart Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005959",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215511/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215508",
+      "title": "Cardiovascular‐kidney‐metabolic Syndrome and Cognitive Decline: A Longitudinal Multi‐regional Study with Neuroimaging Findings.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006434",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215508/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215505",
+      "title": "Context‐specific Modelling of Dementia Risk Across African Cohorts.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004247",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215505/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215498",
+      "title": "Clinical Characteristics Associated with Impaired Cognition in Older Adults with Atrial Fibrillation.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006821",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215498/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215494",
+      "title": "Development, Validation and Algorithmic Fairness of Traditional Statistical and Machine Learning Models for Dementia Risk.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003565",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215494/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215482",
+      "title": "Lifetime Benefits of LDL Control for Dementia Prevention ‐ Findings from the Dementia Risk Pooling Project & a Computer Simulation Model.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005512",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215482/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215475",
+      "title": "Number of Teeth and Cognitive Function in Chilean Older Adults: Findings from MAUCO Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003783",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215475/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215474",
+      "title": "Sex‐stratified Validation of The LIfestyle for BRAin Health (LIBRA) Score for Dementia Prediction: The AGES‐Reykjavik Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004663",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215474/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215472",
+      "title": "Alzheimer’s Disease Disparities and a Unique Cohort for Exposome Discovery in Diverse Populations.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001145",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215472/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215469",
+      "title": "Characterization of Tau‐PET‐positivity and Survival in Atypical AD Variants.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ftd",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002061",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215469/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215468",
+      "title": "Streetview Greenspace Types and Dementia Risk in Older Adults: The Multi‐ethnic Study of Atherosclerosis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000499",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215468/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215456",
+      "title": "Omega‐3 Biomarkers and Incident Dementia and Alzheimer’s Disease: De Novo Harmonized Pooled Analyses of 19 Prospective Cohort Studies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001106",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215456/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215455",
+      "title": "Longitudinal Biopsychosocial Outcomes of Dementia Caregiving: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001574",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215455/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215450",
+      "title": "Hypertension Improves Dementia Outcomes in Asymptomatic Carotid Disease Populations, A Multi‐cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215450/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215435",
+      "title": "Sex‐specific Association of Atrial Fibrillation with Mild Cognitive Impairment: Results from the Heinz Nixdorf Recall Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000265",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215435/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215431",
+      "title": "The Asian Cohort for Alzheimer's Disease (ACAD) Study: 2026 Update.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002429",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215431/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215427",
+      "title": "Metabolic Syndrome and Related Metabolic Abnormalities and Incident Dementia: Japan Public Health Center‐based Prospective Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000260",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215427/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215417",
+      "title": "Early Prediction of Vascular Dementia Risk Using Longitudinal Electronic Health Records.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "vascular",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009193",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215417/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215414",
+      "title": "Burden of Medical Multimorbidity and Polypharmacy Among Patients with Dementia, 2017–2024: A Nationwide Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009172",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215414/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215390",
+      "title": "The Brain Structure and Inflammatory Reveal the Shared and Distinct Mechanisms Between Hearing Loss and Dementia Subtypes.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "vascular",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003896",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215390/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215387",
+      "title": "A Systematic Review of Lifestyle Interventions Aiming to Reduce Dementia Risk Through Behaviour Change in Older People with MCI or SCD.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006944",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215387/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215384",
+      "title": "Domain‐Specific Physical Activity and the Risk of Dementia: A Systematic Review and Meta‐analysis with 5 Million Participants.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005603",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215384/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215380",
+      "title": "Self‐inflicted Violence in Individuals with Dementia: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004976",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215380/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215375",
+      "title": "APOE Genotype Modifies Within‐Individual Associations of the Carbohydrate‐to‐Fat Ratio with Cognition.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004748",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215375/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215369",
+      "title": "Age‐Matching Reveals Higher Dementia‐Related Outcomes Among Neurodivergent Women: A Federated EMR Analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005619",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215369/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215363",
+      "title": "Cardiovascular Risk and APOE ε4 Amplify Domain‐specific Cognitive Decline: Evidence from the Southeast Asian BIOCIS Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003873",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215363/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215362",
+      "title": "Attention‐deficit/hyperactivity Disorder as a Risk Factor for All‐cause Dementia: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003690",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215362/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215360",
+      "title": "Number of Natural Teeth, Denture Use and Cognitively Healthy Life Expectancy Among Older Adults in China: A 10‐year Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215360/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215355",
+      "title": "Long‐term Associations Between ‘Polysocial Risk’ and Dementia: A Retrospective Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001249",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215355/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215349",
+      "title": "Cerebrospinal Fluid Glucose‐6‐phosphate Isomerase as a Tau‐related Biomarker in Alzheimer's Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000368",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215349/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215346",
+      "title": "Cohort Comparison of The FINGER and U.S.POINTER Trials.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002584",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215346/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215344",
+      "title": "Distinguishing Cognitive Decline Due to Normal Aging from Alzheimer’s Disease in Older Adults: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001238",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215344/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215340",
+      "title": "Mechanisms of Exercise Effects on White Matter Lesions: Results from a Randomized Clinical Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "vascular",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215340/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215331",
+      "title": "Age at Menopause and Risk of Dementia: A Real‐world Evidence Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002581",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215331/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215328",
+      "title": "Subjective Cognitive Decline and Early and Late MCI. Progression to Incident Dementia and Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002341",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215328/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215327",
+      "title": "LLM‐powered Automated Metadata Extraction to Accelerate Dementia Cohort Exploration: A COSMIC Use Case.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001044",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215327/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215326",
+      "title": "Age at Onset of Anxiety Disorders and Subsequent Dementia Risk: A Longitudinal Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "vascular",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215326/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215322",
+      "title": "The Prevalence and Incidence of Delirium Superimposed on Dementia in Community Settings: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002301",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215322/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215318",
+      "title": "Glucagon‐like Peptide‐1 Receptor Agonists and Dementia Risk in Type 2 Diabetes: Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002120",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215318/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215313",
+      "title": "Primary Care Prescribing of Anti‐dementia Medications: Exploring Inequalities and Improving Practice.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002579",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215313/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215310",
+      "title": "Associations Between White Matter Hyperintensity Volume and Cognitive Resilience in African American Adults Aged 80 and Older.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215310/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215307",
+      "title": "Longitudinal Association Between Tricyclic Drug Exposure and Risk of Alzheimer’s Disease and Related Dementia in Medicare Beneficiaries.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010549",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215307/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215301",
+      "title": "Physical Activity and Cognitive State Transitions: A 16‐year Longitudinal Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_006011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215301/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215292",
+      "title": "Gene‐Environment Interactions in Young‐Onset Dementia Risk: Preliminary Insights from the UK Biobank.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_008697",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215292/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215288",
+      "title": "Childhood Predictors of Dementia and Mortality: 78 Year Follow Up of the 1946 British Birth Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_008692",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215288/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215279",
+      "title": "Frailty Reveals Domain‐specific Cognitive Patterns Beyond Global Cognition in Older Adults: Evidence from an Aging Cohort in Thailand.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215279/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215268",
+      "title": "Evidence for Bilingualism as a Cognitive Reserve Factor in Biomarker‐confirmed Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009978",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215268/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215266",
+      "title": "Comparing Methods for Estimating Brain‐cognition Associations with Missing Neuroimaging Data.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009130",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215266/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215259",
+      "title": "Ancestry Bias in AI‐based Polygenic Risk Prediction for Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007382",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215259/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215256",
+      "title": "The State of The Evidence on Clinical Trials in Social Engagement, A Systematic Review of Reviews.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007313",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215256/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215241",
+      "title": "Proteomic Signatures of Global Cognitive Trajectories and Incident Cognitive Impairment and Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000942",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215241/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215227",
+      "title": "How Life Course Trajectories of Physical Activity Track with Later Life Cognitive Decline.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000504",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215227/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215224",
+      "title": "Food for Thought: Exploring the Interplay Between Dietary Patterns and Socioeconomic Factors in Alzheimer’s Disease Prevention.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_005151",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215224/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215210",
+      "title": "Genetically Predicted Tofu Intake is Associated with a Reduced Risk of Alzheimer’s Disease in the Asian Population.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002927",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215210/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215207",
+      "title": "Midlife Diet Influences Women’s Risk of Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004066",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215207/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215202",
+      "title": "Beyond Patients: The Effects of Cognitive Impairment and Dementia on Spousal Health Service Utilization.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010798",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215202/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215200",
+      "title": "Lipids in Different Sizes of High‐Density Lipoproteins and Incident Dementia Risk.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_010563",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215200/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215190",
+      "title": "Race and Ethnicity Impact Education‐cognition Associations Independent of Brain Pathologies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009365",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215190/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215183",
+      "title": "Associations of Social Isolation and Loneliness with Risk of Mild Cognitive Impairment in Middle‐aged and Older Adults.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003622",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215183/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215178",
+      "title": "Identification of a Blood Metabolomic Signature of Cognitive Aging.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002965",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215178/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215174",
+      "title": "Are Oral Health Indicators Linked to Cognitive Impairment. Causal Insights from the Canadian Longitudinal Study on Aging.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215174/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215170",
+      "title": "Usual Versus Quick Walking Speed: Differential Associations with Cognition, Depression, Stroke and Dementia in the Framingham Heart Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_007175",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215170/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215160",
+      "title": "Association of Stroke with Dementia and Cognitive Performance Across Multiple Domains Among Brazilian Older Adults: ELSI‐Brazil Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003843",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215160/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215158",
+      "title": "Life‐course Socioeconomic Position and Plasma ATN Biomarkers Among Middle‐aged and Older Hispanic/Latino Adults.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009149",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215158/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215154",
+      "title": "Perodem: A Project to Evaluate the Risk of Dementia in Middle‐aged and Older Nigerians.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_009141",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215154/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215151",
+      "title": "Association of Vegetable and Fruit Intake with Risk of Dementia: Three Prospective Studies and Meta‐analysis of Cohort Studies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_004923",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215151/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215150",
+      "title": "Associations of Vestibular Disorders with Risk of All‐cause and Cause‐specific Dementia: A Prospective Cohort Study in UK Biobank.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_003851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215150/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215147",
+      "title": "Life’s Essential 8 and Cognitive Function: The Doetinchem Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002770",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215147/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215143",
+      "title": "Youth Sports to Alzheimer’s Prevention: Integrating OLA Findings with Exercise‐related Brain Mechanisms.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000339",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215143/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215139",
+      "title": "Targeting the Omega‐6/Omega‐3 Fatty Acid Ratio in Dementia Prevention: Results from a Randomized Controlled Ten‐week Feasibility Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_002933",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215139/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215132",
+      "title": "Development and Validation of a Dementia Risk Prediction Model in Patients with Depression Using Competing Risk Analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000553",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215132/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215107",
+      "title": "Motor Decline Accelerates Progression to Motoric Cognitive Risk Syndrome: A Multi‐state Analysis of A Nationwide Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_001620",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215107/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215106",
+      "title": "Agreement Between the Dementia Population Risk Tool (DemPoRT) and a Modular Literature‐based Dementia Risk Model.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000783",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215106/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43215105",
+      "title": "Adherence‐dependent Effects of a Self‐monitoring Activity Programme on Dementia Incidence: A Randomised Controlled Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-19",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71970_000788",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215105/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "large_sample"
+      ],
+      "priority_score": 13,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
     },
     {
       "id": "43214221",
@@ -132,6 +3554,1025 @@
       "selected_on": "2026-12-21"
     },
     {
+      "id": "43216205",
+      "title": "Mortality Risk of Psychotropic Medications to Manage Challenging Behaviours in People with Dementia: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_004698",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216205/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43216201",
+      "title": "How Do Different Health Care Systems Protect People Living with Dementia from Financial Hardship? A Comparative Multi‐Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_002891",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216201/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-21"
+    },
+    {
+      "id": "43216190",
+      "title": "The Role of Admiral Nurses in Meeting the Psychosocial Needs of People with Young Onset Dementia and Their Carers: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_005811",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216190/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43216164",
+      "title": "Family Finger ‐ A Pilot Randomized Controlled Trial of a Multidomain Lifestyle Intervention for Spousal Caregivers.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_004553",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216164/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213233",
+      "title": "Comparative Effectiveness Of Statin Solubility And Potency On The Risk Of Incident Dementia And Mild Cognitive Impairment.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009312",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213233/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213212",
+      "title": "Communicating Participant Milestones To Enhance Trial Engagement And Retention In A Preclinical Alzheimer’s Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009159",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213212/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "multicenter"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213189",
+      "title": "Undiagnosed Alzheimer’s Pathology In Cardiovascular Patients And Its Implications For Prevention: Broadway Trial Dissected.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_005998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213189/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213171",
+      "title": "Optimizing Machine Learning For Amyloid Rule‐out: Clinical Utility‐driven Analysis And External Validation.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009140",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213171/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213168",
+      "title": "ALZ‐NET Demonstrates Real World Cognition And Safety Outcomes For Participants Receiving Beta Amyloid Targeting Monoclonal Antibodies.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_010046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213168/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213158",
+      "title": "Efficacy And Safety Of Sodium Oligomannate And AChEIs In Alzheimer's Disease: A Meta‐analysis With Meta‐regression And TSA.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_003908",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213158/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213157",
+      "title": "Screening And Baseline Characteristics Of A Ph2b/3 Randomized, Placebo‐Controlled Trial Of Emestedastat In Mild/Moderate AD.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004508",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213157/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213154",
+      "title": "Lecanemab Use In Chinese Patients With Alzheimer Disease: A 12‐month Multicenter Real‐world Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213154/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213151",
+      "title": "Cholinesterase‐inhibitor Treatment On Cognitive Outcomes In Early‐ And Late‐onset Biomarker‐confirmed Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213151/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213132",
+      "title": "Real‐world Safety And Efficacy Of Lecanemab In Alzheimer’s Disease: A Systematic Review And Single‐arm Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004707",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213132/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213107",
+      "title": "Levetiracetam in early AD: Results from a phase 2 randomized controlled clinical trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_002849",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213107/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213102",
+      "title": "Comparing Different Types Of Exercise Training On Cognitive Function In Mild Cognitive Impairment: A 6‐Month Randomized Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_002503",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213102/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213101",
+      "title": "Screening For Amyloid Targeting Therapies: Early Real‐world Data From A German Memory Clinic.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_002610",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213101/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213097",
+      "title": "Hemopexin And Bia Frailty Phenotypes Enable Machine Learning Screening For Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_002526",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213097/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213089",
+      "title": "BACE1 Inhibitors Versus Placebo In The Treatment Of Alzheimer’s Disease: A Meta Analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_003707",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213089/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213078",
+      "title": "PrevenTRON: Rationale and design of a Phase III trial of trontinemab in cognitively unimpaired individuals with biomarkers of Alzheimer’s disease at high risk of clinical decline.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_002868",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213078/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "multicenter"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213057",
+      "title": "Sodium‐channel Blockers Are Associated With A Reduced Risk Of Dementia In People With Late Onset Unexplained Epilepsy.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_001752",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213057/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213050",
+      "title": "Dementia Risk In Adults Aged ≥ 60 Years Treated With SGLT‐2 Versus DPP‐4 Inhibitors: A Grade‐evaluated Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_001639",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213050/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43213048",
+      "title": "Preliminary Analysis Of The Phase 2 Trial For Rapamycin Effects On Alzheimer's Disease And Cognitive Health (REACH).",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_001131",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213048/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212995",
+      "title": "Baseline Imaging Characteristics Of Participants In A Phase 2 Trial Of Etalanetug And Concurrent Lecanemab.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_010449",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212995/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212986",
+      "title": "Can Presence Of Agitation And Other Neuropsychiatric Symptoms Have A Role In Diagnosing Alzheimer’s Disease?",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_008644",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212986/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212977",
+      "title": "Effects Of Pembrolizumab On Cognitive Outcomes In Alzheimer’s Disease: A Meta‐analysis Of Phase III Randomized Controlled Trials.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009643",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212977/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212971",
+      "title": "Dimorphic Mortality In Alzheimer’s Disease Patients Using Antipsychotics: A Real‐world Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009794",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212971/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212966",
+      "title": "NIO752 Silk: Participant Experience After A Phase 1b Randomised, Double‐blinded, Placebo‐controlled, Multicentre Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009027",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212966/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212963",
+      "title": "The Healthy Hearing For Healthy Ageing (HAHA) Randomised Controlled Trial In Older Adults With Hearing Impairment.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212963/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212960",
+      "title": "Cost‐effectiveness Of Anti‐β‐amyloid Monoclonal Antibodies In Early Alzheimer’s Disease: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_009790",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212960/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212944",
+      "title": "Hypertension Treatment And Alzheimer’s Disease Risk By APOE Genotype.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_008586",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212944/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212940",
+      "title": "Safety And Tolerability Of Dronabinol In Alzheimer’s Disease: A Bayesian Meta‐analysis Of European Randomized Trials.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_005552",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212940/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212906",
+      "title": "Impact Of Air Pollution On Parkinson’S And Alzheimer’s Disease Risk In Delhi, India.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_005589",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212906/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212899",
+      "title": "Deep Brain Stimulation Of The Fornix (DBS‐f) For Early‐stage Late‐onset Alzheimer’s Disease: Results Of A Randomized Clinical Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_003917",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212899/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212890",
+      "title": "Efficacy Of Intermittent Theta Burst Stimulation In Alzheimer’s Disease: A Systematic Review And Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004179",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212890/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212862",
+      "title": "Precision Combination Therapy For Alzheimer’s Disease: Data Science Driven And Systems Biology Inspired.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212862/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212856",
+      "title": "Efficacy And Tolerability Of Intermittent Theta‐burst Stimulation In Alzheimer's Disease: A Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_003022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212856/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212855",
+      "title": "Sex‐Specific Associations Between Statin Use, LDL Cholesterol, And Cognitive Decline In Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_004131",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212855/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212827",
+      "title": "Cognitive Efficacy Of Cholinesterase Inhibitors And Memantine In Dementia: A Network Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "dlb",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_000734",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212827/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212824",
+      "title": "Comparative Cognitive Effects Of Cholinesterase Inhibitors Across Dementia Types: Meta‐analysis With Meta‐regression Of Rcts.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "dlb",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_000733",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212824/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212815",
+      "title": "Population Pharmacokinetic And Exposure‐response Analysis Of Brexpiprazole In Japanese Patients With Agitation In Alzheimer’s Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_000948",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212815/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212814",
+      "title": "Comparative Safety Of Cholinesterase Inhibitors And Memantine For Dementia: A Grade‐assessed Network Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_000728",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212814/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212801",
+      "title": "LatAm‐FINGERS: Study design, harmonization, and recruitment of amultidomain randomized trial to prevent cognitive decline in Latin America.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_014380",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212801/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212790",
+      "title": "LatAm‐FINGERS: Main Findings from a Large Randomized Controlled Trial of a Multidomain Lifestyle Intervention to Prevent Cognitive Decline Across Latin America.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_014381",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212790/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
+      "id": "43212783",
+      "title": "Tau Therapeutic Window Framework Improves Inclusion Criteria For Anti‐amyloid Therapies In Alzheimer’s Disease.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71969_008870",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212783/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
       "id": "43212449",
       "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
       "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -155,11 +4596,34 @@
       "selected_on": "2026-12-20"
     },
     {
+      "id": "43212444",
+      "title": "Evaluating the Effects of an E‐health Intervention ‘iSupport’ for Dementia Carers: A Multi‐centre Randomised Controlled Trial in the UK.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_004975",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212444/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct",
+        "multicenter"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
       "id": "43212417",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Modifiable Predictors of Successful Cognitive Aging in Latin America: Evidence from Population‐based Cohorts.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "other",
       "publication_types": [
@@ -173,9 +4637,31 @@
         "cohort",
         "large_sample"
       ],
-      "priority_score": 8,
-      "journal_tiebreak": 0,
+      "priority_score": 7,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
+    },
+    {
+      "id": "43212389",
+      "title": "Better Conversations with Primary Progressive Aphasia & Other Rare Dementias: A Randomised Controlled Speech‐language Teletherapy Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ftd",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_002755",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212389/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
     },
     {
       "id": "43212373",
@@ -225,15 +4711,14 @@
     },
     {
       "id": "43211108",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Effectiveness of iSupport‐Brazil on Reducing Perceived Burden, Anxiety and Depressive Symptoms Among Family Carers of People with Dementia: Results of a Randomized Controlled Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_004986",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43211108/",
@@ -243,15 +4728,15 @@
         "rct"
       ],
       "priority_score": 10,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43211104",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Incident Institutionalization Rates Among Medicare Beneficiaries with Alzheimer's Disease of Mild Cognitive Impairment.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "diagnosis",
       "publication_types": [
@@ -266,20 +4751,19 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43211101",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "The Availability and Uptake of Non‐pharmacological Dementia Interventions in the UK and Barriers to Their Access: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Systematic Review"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_008659",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43211101/",
@@ -289,7 +4773,7 @@
         "systematic"
       ],
       "priority_score": 9,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-21"
     },
     {
@@ -340,10 +4824,10 @@
     },
     {
       "id": "43211066",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Early Infection Detection in People Living with Dementia Using Passive Digital Technology.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "prevention",
       "publication_types": [
@@ -358,7 +4842,7 @@
         "independent"
       ],
       "priority_score": 9,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
@@ -386,10 +4870,10 @@
     },
     {
       "id": "43211034",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Ethnic Differences in Domain‐specific cognitive Performance in Later Life: Evidence from the ELSA‐HCAP2.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "care",
       "publication_types": [
@@ -403,21 +4887,20 @@
         "cohort",
         "large_sample"
       ],
-      "priority_score": 8,
-      "journal_tiebreak": 0,
+      "priority_score": 7,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43210552",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Psychostimulants and Non‐pharmacological Treatments for Apathy in Alzheimer's: A Systematic Review and Meta‐analysis.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Meta-Analysis"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_005749",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210552/",
@@ -427,7 +4910,7 @@
         "systematic"
       ],
       "priority_score": 10,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-21"
     },
     {
@@ -456,10 +4939,10 @@
     },
     {
       "id": "43210508",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Health Service Use and Dementia: Insights from the Brazilian Longitudinal Study of Aging (ELSI‐Brazil Study).",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "diagnosis",
       "publication_types": [
@@ -474,7 +4957,7 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
@@ -503,10 +4986,10 @@
     },
     {
       "id": "43210497",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Preferred Language and Delirium in Hospitalized Older Adults with Dementia: An EHR‐based Cohort Study.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "prevention",
       "publication_types": [
@@ -521,20 +5004,19 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43210473",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Evaluation of the e‐DiVA Virtual Assistant Programme for Dementia Carers: A Multi‐country Pilot Randomised Controlled Trial in Asia Pacific.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_004991",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210473/",
@@ -544,20 +5026,19 @@
         "rct"
       ],
       "priority_score": 10,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43210469",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Better Living with Non‐memory‐led Dementia (BELIDE) Randomised Controlled Trial: Recruitment and Baseline Characteristics.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ftd",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_005717",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210469/",
@@ -567,20 +5048,19 @@
         "rct"
       ],
       "priority_score": 10,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43210466",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Cost Utility and Cost‐effectiveness of the Apple‐tree Programme: Economic Evaluation Embedded Within a Randomised Controlled Trial.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "mci",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_007083",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210466/",
@@ -589,16 +5069,16 @@
       "selection_signals": [
         "rct"
       ],
-      "priority_score": 10,
-      "journal_tiebreak": 0,
+      "priority_score": 9,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-21"
     },
     {
       "id": "43210465",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Social Determinants and Incident Dementia in American Indian and Alaska Native and White Medicare Beneficiaries.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "care",
       "publication_types": [
@@ -613,7 +5093,7 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
@@ -664,15 +5144,14 @@
     },
     {
       "id": "43210454",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "A Mixed‐methods Process Evaluation of a Randomized Controlled Trial for Posterior Cortical Atrophy Caregivers.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_005394",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210454/",
@@ -681,21 +5160,20 @@
       "selection_signals": [
         "rct"
       ],
-      "priority_score": 10,
-      "journal_tiebreak": 0,
+      "priority_score": 9,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43210439",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Healthcare Service Utilisation of People Living with Non‐Alzheimer’s Dementia: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ftd",
       "topic": "other",
       "publication_types": [
-        "Journal Article",
-        "Systematic Review"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_001572",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210439/",
@@ -705,7 +5183,7 @@
         "systematic"
       ],
       "priority_score": 9,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-21"
     },
     {
@@ -779,16 +5257,14 @@
     },
     {
       "id": "43210423",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "A Clinic‐Randomized Trial of a Novel Clinical Decision Support System for Diagnosis of Cognitive Impairment in Primary Care.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Pragmatic Clinical Trial",
-        "Randomized Controlled Trial"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_001545",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210423/",
@@ -798,8 +5274,8 @@
         "rct",
         "large_sample"
       ],
-      "priority_score": 13,
-      "journal_tiebreak": 0,
+      "priority_score": 12,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-21"
     },
     {
@@ -829,10 +5305,10 @@
     },
     {
       "id": "43210398",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Detecting Core Features of Dementia with Lewy Bodies Using Natural Language Processing.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "dlb",
       "topic": "treatment",
       "publication_types": [
@@ -847,20 +5323,19 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
       "id": "43210397",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Technology‐based Dyadic Interventions for Persons Living with Dementia and Caregivers: Systematic Review of Literature.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Systematic Review"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_000855",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210397/",
@@ -870,7 +5345,7 @@
         "systematic"
       ],
       "priority_score": 9,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-20"
     },
     {
@@ -899,12 +5374,12 @@
     },
     {
       "id": "43210025",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Revolutionizing Alzheimer’s Trial Recruitment: Digital Transformation and Rapid Biomarker Access to Eliminate Diagnostic Delay.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
-      "topic": "treatment",
+      "topic": "biomarker",
       "publication_types": [
         "Journal Article"
       ],
@@ -917,7 +5392,7 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
     },
     {
@@ -945,10 +5420,10 @@
     },
     {
       "id": "43210015",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Information and Care Transitions: How the Awareness of Dementia Diagnosis Shapes Financial Management and Long‐term Care.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "diagnosis",
       "publication_types": [
@@ -963,7 +5438,7 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
     },
     {
@@ -1061,10 +5536,10 @@
     },
     {
       "id": "43209958",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Perceived Social Support and Mild Cognitive Impairment in Hispanic Adults: Findings from the HABS‐HD Cohort.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "mci",
       "topic": "care",
       "publication_types": [
@@ -1079,7 +5554,7 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
     },
     {
@@ -1107,15 +5582,14 @@
     },
     {
       "id": "43209945",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Resilience as a Buffer Against Dementia: Systematic Review of Interventions to Foster Resilience in Older Adults.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Systematic Review"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_007378",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43209945/",
@@ -1125,7 +5599,7 @@
         "systematic"
       ],
       "priority_score": 9,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
     },
     {
@@ -1154,6 +5628,28 @@
       "selected_on": "2026-12-21"
     },
     {
+      "id": "43209940",
+      "title": "Neuromodulation for Sleep and Cognition in Mild Cognitive Impairment and Early Alzheimer’s Disease: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_010446",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209940/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
+    },
+    {
       "id": "43209939",
       "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
       "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -1178,10 +5674,10 @@
     },
     {
       "id": "43209918",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "The CRIS Dementia Cohort: A Large Real‐world Electronic Health Records Resource Capturing Cognitive and Neuropsychiatric Care.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "treatment",
       "publication_types": [
@@ -1196,8 +5692,31 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
+    },
+    {
+      "id": "43209914",
+      "title": "Emergency Hospital Admissions in People Living with Dementia From 2017–2024: A Population‐based Matched Cohort Study in North West London.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_007038",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209914/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
     },
     {
       "id": "43209913",
@@ -1271,10 +5790,10 @@
     },
     {
       "id": "43209903",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "The Development of an Evidence‐based App to Predict the Need for Enhanced Care for People with Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "diagnosis",
       "publication_types": [
@@ -1290,7 +5809,7 @@
         "large_sample"
       ],
       "priority_score": 12,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
     },
     {
@@ -1318,10 +5837,10 @@
     },
     {
       "id": "43209898",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Social Welfare and Associations with Entry to Long‐term Care Facilities: A National Cohort Study of People with Dementia.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "other",
       "topic": "other",
       "publication_types": [
@@ -1336,7 +5855,7 @@
         "large_sample"
       ],
       "priority_score": 8,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
     },
     {
@@ -1387,15 +5906,14 @@
     },
     {
       "id": "43209839",
-      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "pubmed_entry_date": "2026-12-18",
+      "title": "Values and Preferences Informing Treatment Decisions in Alzheimer’s Disease and Related Dementias: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
       "disease": "ad",
       "topic": "treatment",
       "publication_types": [
-        "Journal Article",
-        "Systematic Review"
+        "Journal Article"
       ],
       "doi": "10.1002/alz71968_001705",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43209839/",
@@ -1405,8 +5923,31 @@
         "systematic"
       ],
       "priority_score": 9,
-      "journal_tiebreak": 0,
+      "journal_tiebreak": 1,
       "selected_on": "2026-12-21"
+    },
+    {
+      "id": "43209838",
+      "title": "Efficacy and Safety of Brexpiprazole as Treatment for Agitation in Alzheimer's Dementia: A Systematic Review.",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-18",
+      "pubmed_entry_date": "",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz71968_000234",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209838/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 1,
+      "selected_on": "2026-12-22"
     },
     {
       "id": "43207818",

@@ -1,12 +1,268 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-20T18:58:41+00:00",
+    "fetched_at": "2026-12-21T22:19:12+00:00",
     "verified_at": null,
     "source": "ClinicalTrials.gov",
     "description": "Official trial registration data; mechanical categorization."
   },
   "items": [
+    {
+      "id": "NCT07764146",
+      "title": "An Open Label Dose Escalation Study of VY1706 in Participants With Early Alzheimer's Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE1"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "VY1706 Low dose",
+        "VY1706 Mid dose",
+        "VY1706 High Dose",
+        "Anti-AAV9 Total Antibody (TAb) Assay"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07764146",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07637097",
+      "title": "VOCALE LBD: Online Peer Support for Caregivers of People With Lewy Body Dementia",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "dlb",
+      "topic": "care",
+      "interventions": [
+        "VOCALE LBD: Virtual Online Communities for Aging Life Experiences: Lewy Body Dementia",
+        "Standard of Care Educational Materials"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07637097",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07167966",
+      "title": "Alzheimer's Tau Platform: Regimen A - AADvac1",
+      "status": "ENROLLING_BY_INVITATION",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "AADvac1",
+        "Donanemab"
+      ],
+      "mechanism": "amyloid",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07167966",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07166744",
+      "title": "Contribution of Pathological Alpha-synuclein as a Diagnostic Biomarker for Dementia With Lewy Bodies",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "dlb",
+      "topic": "biomarker",
+      "interventions": [
+        "Biological : blood sampling",
+        "nasopharyngeal swab",
+        "Procedure : Lumbar puncture",
+        "Behavioral : clinical, functional, cognitive and psychiatric evaluations"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "France"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07166744",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06957418",
+      "title": "Alzheimer's Tau Platform: Master Protocol",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "AADvac1",
+        "Tau2"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06957418",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06679374",
+      "title": "Reducing Falls With Varenicline in Hypocholinergic Parkinson Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "other",
+      "topic": "other",
+      "interventions": [
+        "Varenicline"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06679374",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06651567",
+      "title": "A Study to Assess the Efficacy and Safety of ITI-1284 in the Treatment of Agitation Associated With Alzheimer's Dementia",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "ITI-1284"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Bulgaria",
+        "Croatia",
+        "Czechia",
+        "Romania",
+        "Serbia",
+        "Slovakia",
+        "Spain",
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06651567",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT05205980",
+      "title": "Perturbation Training Reduces Falls in People With Alzheimer's Disease (AD)",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Perturbation training"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05205980",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT02770482",
+      "title": "Amyloid Beta-peptide 1-40 and Alzheimer's Disease",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "spinal fluid collection"
+      ],
+      "mechanism": "amyloid",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "France"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT02770482",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT01566071",
+      "title": "Ability to Drive of Early Stage Alzheimer Disease",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Assessment of drive abilities"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-21",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "France"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT01566071",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
     {
       "id": "NCT08003424",
       "title": "Sleep TMS for Cognitive Aging",
@@ -1485,33 +1741,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07764146",
-      "title": "An Open Label Dose Escalation Study of VY1706 in Participants With Early Alzheimer's Disease",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "VY1706 Low dose",
-        "VY1706 Mid dose",
-        "VY1706 High Dose",
-        "Anti-AAV9 Total Antibody (TAb) Assay"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-14",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07764146",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07526480",
       "title": "Improving Dementia Care in Primary Practice",
       "status": "RECRUITING",
@@ -2507,30 +2736,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07812337",
-      "title": "Evaluation of a Decision-Support Tool for Blood Biomarker Testing for Alzheimer's Disease in Primary Care",
-      "status": "RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "biomarker",
-      "interventions": [
-        "Shared decision-making support tool"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07812337",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07243600",
       "title": "Improving Neurological Health With Acetylcholine Via Neuroplasticity-based Computerized Exercise in Mild Cognitive Impairment",
       "status": "RECRUITING",
@@ -2634,62 +2839,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT05732935",
-      "title": "Fasting ENHANCE Pilot Study",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "treatment",
-      "interventions": [
-        "Time Restricted Eating intervention",
-        "Successful Aging Comparison Group (LEARN)"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05732935",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT05508789",
-      "title": "A Study of Donanemab (LY3002813) in Participants With Early Symptomatic Alzheimer's Disease (TRAILBLAZER-ALZ 5)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "disease": "ad",
-      "topic": "treatment",
-      "interventions": [
-        "Donanemab"
-      ],
-      "mechanism": "amyloid",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Argentina",
-        "Australia",
-        "China",
-        "Poland",
-        "South Korea",
-        "Spain",
-        "Taiwan",
-        "United Kingdom"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05508789",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT02737878",
       "title": "Reshaping the Path of Mild Cognitive Impairment by Refining Exercise Prescription",
       "status": "COMPLETED",
@@ -2716,37 +2865,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07688213",
-      "title": "A Study to Investigate the Safety and Effectiveness of SAR448851 in Participants With Early Alzheimer's Disease",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "SAR448851"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-07",
-      "has_japan_site": true,
-      "japan_recruiting": true,
-      "japan_recruiting_now": true,
-      "countries": [
-        "Australia",
-        "Canada",
-        "China",
-        "Germany",
-        "Japan",
-        "Spain",
-        "United Kingdom",
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07688213",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT06934720",
       "title": "VR-based Physical Activity and Reminiscence Therapy",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -2768,55 +2886,6 @@
         "Hong Kong"
       ],
       "url": "https://clinicaltrials.gov/study/NCT06934720",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT03900273",
-      "title": "Development of Novel Measures for Alzheimer's Disease Prevention Trials",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "prevention",
-      "interventions": [
-        "No Practice Effects (NPE) cognitive battery, and Miami Computerized Functional Assessment ",
-        "Preclinical Alzheimer's Cognitive Composite (PACC), Alzheimer's Disease Assessment Scale-C"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-07",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT03900273",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT01747213",
-      "title": "Bisnorcymserine in Healthy Adult Volunteers",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "other",
-      "topic": "other",
-      "interventions": [
-        "BNC"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-07",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT01747213",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -3882,56 +3951,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07167966",
-      "title": "Alzheimer's Tau Platform: Regimen A - AADvac1",
-      "status": "ENROLLING_BY_INVITATION",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "treatment",
-      "interventions": [
-        "AADvac1",
-        "Donanemab"
-      ],
-      "mechanism": "amyloid",
-      "updated": "2026-11-25",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07167966",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06957418",
-      "title": "Alzheimer's Tau Platform: Master Protocol",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "AADvac1",
-        "Tau2"
-      ],
-      "mechanism": "other",
-      "updated": "2026-11-25",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06957418",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT03913637",
       "title": "Facilitating Optimal Routines in Aging",
       "status": "COMPLETED",
@@ -4380,36 +4399,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT04191486",
-      "title": "Efficacy and Safety of T-817MA in Patients With Mild Cognitive Impairment (MCI) Due to Alzheimer's Disease (AD) or Mild AD",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "T-817MA"
-      ],
-      "mechanism": "symptomatic",
-      "updated": "2026-11-20",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Czechia",
-        "Germany",
-        "Hungary",
-        "Ireland",
-        "Netherlands",
-        "Spain",
-        "United Kingdom"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT04191486",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT01818661",
       "title": "Longitudinal Multi-Modality Imaging in Progressive Apraxia of Speech",
       "status": "RECRUITING",
@@ -4552,31 +4541,6 @@
         "Spain"
       ],
       "url": "https://clinicaltrials.gov/study/NCT06378372",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07637097",
-      "title": "VOCALE LBD: Online Peer Support for Caregivers of People With Lewy Body Dementia",
-      "status": "RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "dlb",
-      "topic": "care",
-      "interventions": [
-        "VOCALE LBD: Virtual Online Communities for Aging Life Experiences: Lewy Body Dementia",
-        "Standard of Care Educational Materials"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-11-12",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07637097",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -5188,6 +5152,28 @@
         "Denmark"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07485283",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07444554",
+      "title": "High-Velocity Resistance Training for Brain Blood Flow and Cognitive Function in Older Adults",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "other",
+      "topic": "other",
+      "interventions": [
+        "High-Velocity Resistance Training"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-10-14",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [],
+      "url": "https://clinicaltrials.gov/study/NCT07444554",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     }
