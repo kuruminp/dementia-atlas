@@ -1,12 +1,176 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-21T22:19:12+00:00",
+    "fetched_at": "2026-12-22T20:38:26+00:00",
     "verified_at": null,
     "source": "ClinicalTrials.gov",
     "description": "Official trial registration data; mechanical categorization."
   },
   "items": [
+    {
+      "id": "NCT08008793",
+      "title": "Prospective Assessment of the Etiological Contribution of Neurodegenerative Diseases in de Novo Late-onset Epilepsy (Age > 55)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ftd",
+      "topic": "imaging",
+      "interventions": [
+        "Antiseizure drugs (if necessary):lamotrigine, levetiracetam, lacosamide, pregabalin, gabap",
+        "Multiparametric brain MRI",
+        "Standard electroencephalogram",
+        "CSF sampling (optional)"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-22",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "France"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT08008793",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT08003424",
+      "title": "Sleep TMS for Cognitive Aging",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "mci",
+      "topic": "prevention",
+      "interventions": [
+        "Sleep-TMS",
+        "Wake-TMS",
+        "Sham/Electrical Stimulation Control"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-22",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT08003424",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07636811",
+      "title": "A Study to Evaluate Mivelsiran in Adult Participants With Early-Stage Down Syndrome-Associated Alzheimer's Disease (DS-AD)",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Mivelsiran"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-22",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Ireland",
+        "Italy",
+        "Spain",
+        "United Kingdom",
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07636811",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07558785",
+      "title": "Telemedicine Self-examination of Speech and Memory for Rapid Detection of Cognitive Impairments Using Machine Learning Methods",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ftd",
+      "topic": "diagnosis",
+      "interventions": [
+        "The Repeatable Battery for the Assessment of Neuropsychological Status (RBANS)",
+        "the Mississippi Aphasia Screening Test",
+        "Amnesia Light and Brief Assessment (ALBA)",
+        "The Picture naming and immediate recall test (PICNIR)"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-22",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Czechia"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07558785",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06402838",
+      "title": "A Study to Evaluate the Safety and Biomarker Effects of RO7269162 in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease (AD)",
+      "status": "COMPLETED",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "biomarker",
+      "interventions": [
+        "RO7269162"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-22",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Chile",
+        "Denmark",
+        "France",
+        "Germany",
+        "Italy",
+        "Poland",
+        "South Korea",
+        "Spain",
+        "United Kingdom"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06402838",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT05845918",
+      "title": "PRogram to Improve Stress-levels and Enhance Memory",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "mci",
+      "topic": "other",
+      "interventions": [
+        "PRISEM Remote"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-22",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05845918",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
     {
       "id": "NCT07764146",
       "title": "An Open Label Dose Escalation Study of VY1706 in Participants With Early Alzheimer's Disease",
@@ -260,32 +424,6 @@
         "France"
       ],
       "url": "https://clinicaltrials.gov/study/NCT01566071",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT08003424",
-      "title": "Sleep TMS for Cognitive Aging",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "mci",
-      "topic": "prevention",
-      "interventions": [
-        "Sleep-TMS",
-        "Wake-TMS",
-        "Sham/Electrical Stimulation Control"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-18",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT08003424",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -1110,38 +1248,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07178210",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06402838",
-      "title": "A Study to Evaluate the Safety and Biomarker Effects of RO7269162 in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease (AD)",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "biomarker",
-      "interventions": [
-        "RO7269162"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-16",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Chile",
-        "Denmark",
-        "France",
-        "Germany",
-        "Italy",
-        "Poland",
-        "South Korea",
-        "Spain",
-        "United Kingdom"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06402838",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -2761,59 +2867,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07234942",
-      "title": "A Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7812653 in Participants With Early Symptomatic Alzheimer's Disease (eAD)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "RO7812653"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Canada",
-        "Netherlands",
-        "Poland",
-        "Spain",
-        "Sweden",
-        "United Kingdom"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07234942",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06245499",
-      "title": "Aging Brain Care Virtual Program",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "Aging Brain Care Virtual Program"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-08",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06245499",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT06168604",
       "title": "Evaluating the Efficacy of the Pain Identification and Communication Toolkit",
       "status": "RECRUITING",
@@ -4324,31 +4377,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT06657274",
-      "title": "EARLY-COGN^3 - Smart Digital Solutions for EARLY Treatment of COGnitive Disability: a Neuropsychological, Neurophysiological and Neurobiological Perspective in Chronic Neurological Diseases - PNRR-MCNT2-2023-12377069",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "mci",
-      "topic": "treatment",
-      "interventions": [
-        "RICORDO-DTx",
-        "Home-based unstructured cognitive stimulation"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-11-20",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Italy"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06657274",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT05968703",
       "title": "Combined STN and NBM Deep Brain Stimulation for Mild Cognitive Impairment in Parkinson's Disease",
       "status": "RECRUITING",
@@ -5152,28 +5180,6 @@
         "Denmark"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07485283",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07444554",
-      "title": "High-Velocity Resistance Training for Brain Blood Flow and Cognitive Function in Older Adults",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "other",
-      "topic": "other",
-      "interventions": [
-        "High-Velocity Resistance Training"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-10-14",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [],
-      "url": "https://clinicaltrials.gov/study/NCT07444554",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     }
