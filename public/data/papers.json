@@ -1,15 +1,16 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-22T20:38:26+00:00",
+    "fetched_at": "2026-12-23T20:21:33+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1279,
+    "archive_count": 1289,
     "lookback_days": 14,
-    "newly_added": 19,
+    "newly_added": 10,
     "pending_pmids": [
+      "25577942",
       "33760564",
       "29763097",
       "32134616",
@@ -17,6 +18,238 @@
     ]
   },
   "items": [
+    {
+      "id": "43230999",
+      "title": "Comorbidity patterns and outpatient healthcare utilization and expenditure in patients with dementia: an 11-year retrospective cohort study using association rule mining and regression analysis.",
+      "journal": "Journal of medical economics",
+      "date": "2026-12-23",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1080/13696998.2026.2771096",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230999/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43230932",
+      "title": "Interleukin-2 dosing frequency shapes plasma and cerebrospinal fluid proteomic responses in Alzheimer's disease.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.1002/alz.72065",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230932/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43230927",
+      "title": "Sex differences in astrocytic reactivity and its association with cognitive decline in cognitively unimpaired older adults.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.72069",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230927/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43230266",
+      "title": "Intelligent Medical System Combined with Interdisciplinary Care Team for Community-Dwelling Older Adults with Mild Cognitive Impairment: A Randomized Controlled Trial.",
+      "journal": "Journal of multidisciplinary healthcare",
+      "date": "2026-12-17",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.2147/JMDH.S642151",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230266/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43229651",
+      "title": "Mechanistic AI uncovers disrupted neural synchrony as a generalizable biomarker across neurodegenerative diseases.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/alz.72030",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229651/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43229631",
+      "title": "Hemoglobin Glycation Index and Incident Neurodegenerative Disease in Middle-Aged and Older Chinese Adults: Evidence From CHARLS.",
+      "journal": "Brain and behavior",
+      "date": "2026-12",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1002/brb3.72057",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229631/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43229324",
+      "title": "Reducing Alzheimer's diagnostic uncertainty with a sequential plasma p-tau217 workflow in real-world memory clinic practice.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-10-02",
+      "pubmed_entry_date": "2026-12-22",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13195-026-02218-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229324/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43229312",
+      "title": "Criteria-based probable REM sleep behaviour disorder and risk of Lewy body dementia: analyses of a memory clinic cohort and a community cohort.",
+      "journal": "Alzheimer's research & therapy",
+      "date": "2026-10-02",
+      "pubmed_entry_date": "2026-12-22",
+      "disease": "dlb",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s13195-026-02207-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229312/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43229097",
+      "title": "Utilization of long-term care resources for people with dementia in Taiwan: a three-year cohort study.",
+      "journal": "BMC public health",
+      "date": "2026-10-03",
+      "pubmed_entry_date": "2026-12-22",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12889-026-29758-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229097/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
+    {
+      "id": "43229013",
+      "title": "Transitions and predictive factors of cognitive frailty states in rural older adults: a prospective cohort study.",
+      "journal": "BMC geriatrics",
+      "date": "2026-10-03",
+      "pubmed_entry_date": "2026-12-22",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12877-026-08426-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229013/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-24"
+    },
     {
       "id": "43226554",
       "title": "Abstract Supplement: Technology and Dementia Preconference.",
@@ -9409,7 +9642,7 @@
       "id": "43186820",
       "title": "Parental severe depression and offspring dementia risk: A prospective study in the UK Biobank.",
       "journal": "Journal of affective disorders",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "pubmed_entry_date": "2026-12-14",
       "disease": "other",
       "topic": "biomarker",
