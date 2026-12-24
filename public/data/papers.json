@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-23T20:21:33+00:00",
+    "fetched_at": "2026-12-24T20:24:59+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1289,
+    "archive_count": 1300,
     "lookback_days": 14,
-    "newly_added": 10,
+    "newly_added": 11,
     "pending_pmids": [
       "25577942",
       "33760564",
@@ -18,6 +18,237 @@
     ]
   },
   "items": [
+    {
+      "id": "43238865",
+      "title": "Precision Diagnostics in Alzheimer's Disease: Hierarchical Multimodal Architecture and Modality Saturation in the NACC Cohort.",
+      "journal": "Journal of personalized medicine",
+      "date": "2026-12-02",
+      "pubmed_entry_date": "2026-12-24",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3390/jpm16120622",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238865/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent",
+        "large_sample"
+      ],
+      "priority_score": 12,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43236643",
+      "title": "Long-term risk of dementia after open thoracic aortic surgery: A population-based cohort study.",
+      "journal": "JTCVS open",
+      "date": "2026-09-29",
+      "pubmed_entry_date": "2026-12-24",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.xjon.2026.102120",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236643/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43235298",
+      "title": "Indoor air pollution and cognitive health in older adults: a systematic review and meta-analysis.",
+      "journal": "BMC geriatrics",
+      "date": "2026-10-01",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "doi": "10.1186/s12877-026-08329-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235298/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "large_sample"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43235092",
+      "title": "Decomposition of the systemic immune-inflammation index reveals neutrophil- and lymphocyte-driven, non-linear risk of progression from mild cognitive impairment to dementia.",
+      "journal": "BMC neurology",
+      "date": "2026-10-06",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "mci",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12883-026-05412-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235092/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43235073",
+      "title": "Association between living arrangements and long-term health outcomes among older adults with mild cognitive impairment: a longitudinal cohort study using data from a nationally representative survey in China.",
+      "journal": "BMC geriatrics",
+      "date": "2026-10-03",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "mci",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1186/s12877-026-08271-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235073/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43234699",
+      "title": "Time in Target Range for Body Mass Index and Risk of Mild Cognitive Impairment in Chinese Middle-Aged and Older Adults: A Landmark Analysis of CHARLS.",
+      "journal": "The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry",
+      "date": "2026-12-04",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.jagp.2026.12.006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234699/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43234292",
+      "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms.",
+      "journal": "Biological psychiatry",
+      "date": "2026-12-23",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.biopsych.2026.12.010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234292/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43234257",
+      "title": "Effects of Zehn-e Khodyar, a Gamified Mobile Self-Management Intervention, on Cognitive Function and Self-Management in Adults with Mild Cognitive Impairment: A Randomized Controlled Trial.",
+      "journal": "Archives of physical medicine and rehabilitation",
+      "date": "2026-12-23",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.apmr.2026.11.014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234257/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43233593",
+      "title": "A pilot individually randomized controlled trial of a culturally adapted multidomain lifestyle intervention on Alzheimer's disease risk index scores in older adults.",
+      "journal": "Geriatric nursing (New York, N.Y.)",
+      "date": "2026-12-23",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.gerinurse.2026.104528",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233593/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
+    {
+      "id": "43233470",
+      "title": "Development, Usability Testing, and Pilot Randomized Controlled Trial of WeCareToFeedDysphagia: Web-Based Tool to Reduce Burden in Caregivers of Community-Dwelling Persons With Dementia and Oropharyngeal Dysphagia.",
+      "journal": "JMIR aging",
+      "date": "2026-12-23",
+      "pubmed_entry_date": "2026-12-23",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "doi": "10.2196/104737",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233470/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
+    },
     {
       "id": "43230999",
       "title": "Comorbidity patterns and outpatient healthcare utilization and expenditure in patients with dementia: an 11-year retrospective cohort study using association rule mining and regression analysis.",
@@ -8777,6 +9008,31 @@
       "priority_score": 10,
       "journal_tiebreak": 1,
       "selected_on": "2026-12-19"
+    },
+    {
+      "id": "43203415",
+      "title": "Gut Microbiota and Alzheimer's Disease: A Comparative Bibliometric Analysis of Web of Science and Scopus with Visual Mapping of Research Trajectories (2010-2025).",
+      "journal": "Molecular neurobiology",
+      "date": "2026-12-17",
+      "pubmed_entry_date": "2026-12-17",
+      "disease": "ad",
+      "topic": "care",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Review",
+        "Systematic Review"
+      ],
+      "doi": "10.1007/s12035-026-06398-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203415/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-25"
     },
     {
       "id": "43202311",
