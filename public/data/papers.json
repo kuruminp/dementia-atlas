@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-24T20:24:59+00:00",
+    "fetched_at": "2026-12-25T20:20:59+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1300,
+    "archive_count": 1301,
     "lookback_days": 14,
-    "newly_added": 11,
+    "newly_added": 1,
     "pending_pmids": [
       "25577942",
       "33760564",
@@ -18,6 +18,28 @@
     ]
   },
   "items": [
+    {
+      "id": "43239856",
+      "title": "Brain Network Plasticity Underlying Tai Chi-Enhanced Dynamic Postural Control in Older Adults with Mild Cognitive Impairment: A Randomized Trial.",
+      "journal": "Medicine and science in sports and exercise",
+      "date": "2026-12-24",
+      "pubmed_entry_date": "2026-12-24",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1249/MSS.0000000000004245",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239856/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-26"
+    },
     {
       "id": "43238865",
       "title": "Precision Diagnostics in Alzheimer's Disease: Hierarchical Multimodal Architecture and Modality Saturation in the NACC Cohort.",
