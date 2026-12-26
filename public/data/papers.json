@@ -1,16 +1,19 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-25T20:20:59+00:00",
+    "fetched_at": "2026-12-26T19:14:20+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
     "archive_count": 1301,
     "lookback_days": 14,
-    "newly_added": 1,
+    "newly_added": 0,
     "pending_pmids": [
+      "32809445",
       "25577942",
+      "32644646",
+      "28723030",
       "33760564",
       "29763097",
       "32134616",
