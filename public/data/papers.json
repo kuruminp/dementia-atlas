@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-26T19:14:20+00:00",
+    "fetched_at": "2026-12-27T19:20:36+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1301,
+    "archive_count": 1302,
     "lookback_days": 14,
-    "newly_added": 0,
+    "newly_added": 1,
     "pending_pmids": [
       "32809445",
       "25577942",
@@ -21,6 +21,29 @@
     ]
   },
   "items": [
+    {
+      "id": "43243224",
+      "title": "Effects of CYP2D6 Polymorphisms on the Efficacy of Donepezil in Patients with Alzheimer's Disease: A Systematic Review and Meta-Analysis.",
+      "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+      "date": "2026-12-26",
+      "pubmed_entry_date": "2026-12-26",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.ejps.2026.107755",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243224/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-28"
+    },
     {
       "id": "43239856",
       "title": "Brain Network Plasticity Underlying Tai Chi-Enhanced Dynamic Postural Control in Older Adults with Mild Cognitive Impairment: A Randomized Trial.",
