@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-29T00:00:28+00:00",
+    "fetched_at": "2026-12-29T21:40:21+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1316,
+    "archive_count": 1320,
     "lookback_days": 14,
-    "newly_added": 14,
+    "newly_added": 4,
     "pending_pmids": [
       "32809445",
       "25577942",
@@ -21,6 +21,97 @@
     ]
   },
   "items": [
+    {
+      "id": "43253000",
+      "title": "Validity of App-Assisted Functional Assessment Staging of Dementia by Family Caregivers.",
+      "journal": "Journal of gerontological nursing",
+      "date": "2027-01-01",
+      "pubmed_entry_date": "2026-12-29",
+      "disease": "other",
+      "topic": "care",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "doi": "10.3928/00989134-20261207-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253000/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-30"
+    },
+    {
+      "id": "43252732",
+      "title": "Attention-Deficit/Hyperactivity Disorder and Risk of Dementia in Adults: A Systematic Review and Meta-Analysis.",
+      "journal": "Journal of attention disorders",
+      "date": "2026-12-29",
+      "pubmed_entry_date": "2026-12-29",
+      "disease": "other",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/10870547261512795",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252732/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-30"
+    },
+    {
+      "id": "43251648",
+      "title": "Immunoglobulin G Glycosylation Trajectories and Their Associations With Mortality and Dementia in Older Adults: A Multi-Cohort Study.",
+      "journal": "Aging cell",
+      "date": "2027-01",
+      "pubmed_entry_date": "2026-12-29",
+      "disease": "other",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1111/acel.70922",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251648/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-30"
+    },
+    {
+      "id": "43250412",
+      "title": "Effects of computerized cognitive training on cognitive function in older adults with mild cognitive impairment or dementia: an umbrella review with Bayesian hierarchical meta-analysis.",
+      "journal": "Psychiatry research",
+      "date": "2026-12-26",
+      "pubmed_entry_date": "2026-12-28",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.psychres.2026.117745",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250412/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2026-12-30"
+    },
     {
       "id": "43249710",
       "title": "Effects of repetitive transcranial magnetic stimulation on P300 event-related potentials in patients with Alzheimer's disease: a study with descriptive evidence in mild cognitive impairment.",

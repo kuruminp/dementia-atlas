@@ -1,12 +1,261 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-29T00:00:28+00:00",
+    "fetched_at": "2026-12-29T21:40:21+00:00",
     "verified_at": null,
     "source": "ClinicalTrials.gov",
     "description": "Official trial registration data; mechanical categorization."
   },
   "items": [
+    {
+      "id": "NCT08018374",
+      "title": "Combined Exercise and Computerized Cognitive Training for People With Mild Dementia.",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "mci",
+      "topic": "prevention",
+      "interventions": [
+        "Combined training",
+        "Exercise-only"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Taiwan"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT08018374",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07721467",
+      "title": "Neuroplasticity Enhancement From Cognitive Training Reinforced by Psilocybin",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Psilocybin",
+        "Cognitive Training"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07721467",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT07169630",
+      "title": "PET Imaging of Phosphodiesterase-4 (PDE4) in Volunteers With Alzheimer Disease (AD) or Mild Cognitive Impairment (MCI)",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE1"
+      ],
+      "disease": "ad",
+      "topic": "imaging",
+      "interventions": [
+        "18F-PF974",
+        "18F-florbetaben"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07169630",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06995638",
+      "title": "Improving Executive Control in Cognitively Healthy Older Adults: the MUltitasking STrategy (MUST) Study",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "Web-based Cognitive Training (with strategy)",
+        "Web-based Cognitive Training (without strategy)"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06995638",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06718140",
+      "title": "tFUS for Memory in mNCD and Healthy Adults",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE1"
+      ],
+      "disease": "other",
+      "topic": "other",
+      "interventions": [
+        "Transcranial Focused Ultrasound"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06718140",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT06417086",
+      "title": "Clinical Evaluation of Acupuncture Treatment on Alzheimer's Disease in APOE e4 Carriers and Non-Carriers",
+      "status": "RECRUITING",
+      "phases": [
+        "NA"
+      ],
+      "disease": "ad",
+      "topic": "treatment",
+      "interventions": [
+        "Acupuncture",
+        "Sham Acupuncture",
+        "Donepezil"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "China"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06417086",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT05859230",
+      "title": "Probiotic Intervention on Gut Microbiota and Cognitive Functioning in Older Adults With a Mild Cognitive Impairment",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "mci",
+      "topic": "treatment",
+      "interventions": [
+        "Experimental: The probiotic drink study group",
+        "Placebo Comparator: The placebo drink study group"
+      ],
+      "mechanism": "symptomatic",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "Singapore"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05859230",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT05423912",
+      "title": "Keeping on Course: A Communication-Focused Psychoeducational Program",
+      "status": "COMPLETED",
+      "phases": [
+        "NA"
+      ],
+      "disease": "mci",
+      "topic": "care",
+      "interventions": [
+        "Keeping on Course Program"
+      ],
+      "mechanism": "non_drug",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05423912",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT05336695",
+      "title": "Assess Fibrin in Brains With AD/ADRD",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "disease": "ad",
+      "topic": "imaging",
+      "interventions": [
+        "PET/MR Imaging",
+        "64Cu-FBP8"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05336695",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
+    {
+      "id": "NCT03821857",
+      "title": "Sex-Specific Effects of Endocrine Disruption on Aging and Alzheimer's Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE4"
+      ],
+      "disease": "ad",
+      "topic": "other",
+      "interventions": [
+        "18-F-Flortaucipir"
+      ],
+      "mechanism": "other",
+      "updated": "2026-12-29",
+      "has_japan_site": false,
+      "japan_recruiting": false,
+      "japan_recruiting_now": false,
+      "countries": [
+        "United States"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT03821857",
+      "source": "ClinicalTrials.gov",
+      "study_type": "INTERVENTIONAL"
+    },
     {
       "id": "NCT08015189",
       "title": "Effectiveness of the Kessler Foundation Modified Story Memory Technique (KF-mSMT) in People Living With Mild Cognitive Impairment",
@@ -227,31 +476,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07721467",
-      "title": "Neuroplasticity Enhancement From Cognitive Training Reinforced by Psilocybin",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "Psilocybin",
-        "Cognitive Training"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-28",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07721467",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT07563270",
       "title": "GAPcareAD: A Brief Emergency Department Intervention to Address Post-Fall Care Needs of Persons Living With Dementia and Care Partners",
       "status": "RECRUITING",
@@ -297,31 +521,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT07252310",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07169630",
-      "title": "PET Imaging of Phosphodiesterase-4 (PDE4) in Volunteers With Alzheimer Disease (AD) or Mild Cognitive Impairment (MCI)",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "imaging",
-      "interventions": [
-        "18F-PF974",
-        "18F-florbetaben"
-      ],
-      "mechanism": "symptomatic",
-      "updated": "2026-12-28",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07169630",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -2601,56 +2800,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT07142278",
-      "title": "DUVAX: A Phase 1 Alzheimer's Vaccine Study Targeting Amyloid-Beta and Tau",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "DUVAX 200 µg",
-        "DUVAX 400 µg",
-        "Placebo (Adjuvant only)"
-      ],
-      "mechanism": "amyloid",
-      "updated": "2026-12-11",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07142278",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06745934",
-      "title": "Strengthening Health and Insight in New Educators",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "NA"
-      ],
-      "disease": "other",
-      "topic": "other",
-      "interventions": [
-        "Healthy Minds Program"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-12-11",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06745934",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT06490822",
       "title": "The Skin as a Window to the Central Nervous System in Frontotempolar Lombar Degeneration",
       "status": "RECRUITING",
@@ -2726,50 +2875,28 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT05181475",
-      "title": "Long-term Efficacy and Safety Study of GV-971",
-      "status": "COMPLETED",
+      "id": "NCT05738486",
+      "title": "A Study of Different Donanemab (LY3002813) Dosing Regimens in Adults With Early Alzheimer's Disease (TRAILBLAZER-ALZ 6)",
+      "status": "ACTIVE_NOT_RECRUITING",
       "phases": [
-        "PHASE4"
+        "PHASE3"
       ],
       "disease": "ad",
-      "topic": "other",
+      "topic": "treatment",
       "interventions": [
-        "Sodium Oligomannate Capsules (GV-971)"
+        "Donanemab",
+        "Dexamethasone"
       ],
-      "mechanism": "other",
+      "mechanism": "amyloid",
       "updated": "2026-12-11",
       "has_japan_site": false,
       "japan_recruiting": false,
       "japan_recruiting_now": false,
       "countries": [
-        "China"
+        "United Kingdom",
+        "United States"
       ],
-      "url": "https://clinicaltrials.gov/study/NCT05181475",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT05058040",
-      "title": "A Clinical Study to Evaluate the Long-Term Safety Sodium Oligomannate Capsules (GV-971)",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE4"
-      ],
-      "disease": "ad",
-      "topic": "other",
-      "interventions": [
-        "Sodium Oligomannate Capsules"
-      ],
-      "mechanism": "other",
-      "updated": "2026-12-11",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05058040",
+      "url": "https://clinicaltrials.gov/study/NCT05738486",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -4288,56 +4415,6 @@
       "study_type": "INTERVENTIONAL"
     },
     {
-      "id": "NCT06775964",
-      "title": "Stem Cell Therapy for Early Alzheimer's Disease",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "disease": "ad",
-      "topic": "treatment",
-      "interventions": [
-        "adMSC"
-      ],
-      "mechanism": "other",
-      "updated": "2026-11-24",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06775964",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06434168",
-      "title": "Impact of Yoga on Cognitive Function",
-      "status": "ENROLLING_BY_INVITATION",
-      "phases": [
-        "NA"
-      ],
-      "disease": "mci",
-      "topic": "treatment",
-      "interventions": [
-        "Yoga intervention",
-        "Control condition"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-11-24",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06434168",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
       "id": "NCT06191198",
       "title": "Communication Bridge 3 Study",
       "status": "RECRUITING",
@@ -4410,31 +4487,6 @@
         "Canada"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05079464",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07519798",
-      "title": "Effects of Transcranial Temporal Interference Stimulation on Cognitive Function in Mild Cognitive Impairment",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "mci",
-      "topic": "other",
-      "interventions": [
-        "Active Temporal Interference Stimulation (TIS)",
-        "Placebo / Sham TIS"
-      ],
-      "mechanism": "symptomatic",
-      "updated": "2026-11-23",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "China"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07519798",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     },
@@ -5159,65 +5211,6 @@
         "United States"
       ],
       "url": "https://clinicaltrials.gov/study/NCT04046991",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT06563453",
-      "title": "Implication of Cognitive Reserve in Non-pharmacological Intervention Outcomes",
-      "status": "COMPLETED",
-      "phases": [
-        "NA"
-      ],
-      "disease": "dlb",
-      "topic": "treatment",
-      "interventions": [
-        "transcranial alternating current stimulation"
-      ],
-      "mechanism": "non_drug",
-      "updated": "2026-10-16",
-      "has_japan_site": false,
-      "japan_recruiting": false,
-      "japan_recruiting_now": false,
-      "countries": [
-        "Czechia"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06563453",
-      "source": "ClinicalTrials.gov",
-      "study_type": "INTERVENTIONAL"
-    },
-    {
-      "id": "NCT07498426",
-      "title": "A Study to Evaluate the Efficacy of NIO752 in Participants With Progressive Supranuclear Palsy",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "disease": "other",
-      "topic": "other",
-      "interventions": [
-        "NIO752"
-      ],
-      "mechanism": "other",
-      "updated": "2026-10-15",
-      "has_japan_site": true,
-      "japan_recruiting": true,
-      "japan_recruiting_now": true,
-      "countries": [
-        "Australia",
-        "Belgium",
-        "China",
-        "France",
-        "Germany",
-        "Italy",
-        "Japan",
-        "Netherlands",
-        "South Korea",
-        "Spain",
-        "United Kingdom",
-        "United States"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07498426",
       "source": "ClinicalTrials.gov",
       "study_type": "INTERVENTIONAL"
     }
