@@ -1,14 +1,14 @@
 {
   "meta": {
     "mode": "api",
-    "fetched_at": "2026-12-29T21:40:21+00:00",
+    "fetched_at": "2026-12-31T21:09:02+00:00",
     "verified_at": null,
     "source": "PubMed",
     "description": "Metadata-based research prioritization; not scientific appraisal.",
     "selection_method": "metadata_quality_v1",
-    "archive_count": 1320,
+    "archive_count": 1339,
     "lookback_days": 14,
-    "newly_added": 4,
+    "newly_added": 19,
     "pending_pmids": [
       "32809445",
       "25577942",
@@ -21,6 +21,449 @@
     ]
   },
   "items": [
+    {
+      "id": "43261146",
+      "title": "Efficacy and safety of crisdesalazine in aged dogs with canine cognitive dysfunction syndrome: a randomized, placebo-controlled multicenter trial.",
+      "journal": "Frontiers in veterinary science",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-31",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "doi": "10.3389/fvets.2026.2006335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261146/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43260799",
+      "title": "Fish Intake in Older Adulthood on Global Cognition, Cognitive Decline, and Cognitive Subscores: A Systematic Review and Meta-analysis.",
+      "journal": "Current developments in nutrition",
+      "date": "2026-11-30",
+      "pubmed_entry_date": "2026-12-31",
+      "disease": "other",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1016/j.cdnut.2026.109601",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260799/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43260498",
+      "title": "Text-Speech Fusion with Class-Conditional CORAL Auxiliary Training for Alzheimer's Disease Detection: An Internally Validated Classification Study.",
+      "journal": "Clinical interventions in aging",
+      "date": "2026-12-25",
+      "pubmed_entry_date": "2026-12-31",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "doi": "10.2147/CIA.S650456",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260498/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43260322",
+      "title": "Global research landscape and thematic evolution of antidiabetic drugs and cognitive impairment: a bibliometric analysis.",
+      "journal": "Frontiers in endocrinology",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-31",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fendo.2026.1999747",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260322/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43260267",
+      "title": "The effects of Tai Chi on cognitive function in patients with mild cognitive impairment: an umbrella review.",
+      "journal": "Frontiers in public health",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-31",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fpubh.2026.2019214",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260267/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43260209",
+      "title": "Carrier protein supplementation preserves cerebrospinal fluid GFAP and Alzheimer's disease-associated group differences across freeze-thaw cycles.",
+      "journal": "Frontiers in aging neuroscience",
+      "date": "2026-12-16",
+      "pubmed_entry_date": "2026-12-31",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fnagi.2026.2008577",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260209/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43258986",
+      "title": "One workout transiently modulates entorhinal coding in adults at genetic risk for Alzheimer's disease.",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "date": "2026-12-30",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "ad",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1523/JNEUROSCI.0401-26.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258986/",
+      "source": "PubMed",
+      "research_type": "discovery",
+      "selection_signals": [
+        "discovery",
+        "independent"
+      ],
+      "priority_score": 7,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43258412",
+      "title": "Acute effects of Baduanjin and elastic-band resistance exercise on visuospatial working memory in older adults with mild cognitive impairment: A randomised controlled trial.",
+      "journal": "Maturitas",
+      "date": "2026-12-22",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "mci",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.maturitas.2026.109229",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258412/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43258331",
+      "title": "Heterogeneity in folate and vitamin B12 associations with Alzheimer's disease-related plasma biomarkers as a function of cognitive status, race, and ethnicity.",
+      "journal": "Neurobiology of aging",
+      "date": "2026-12-26",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "ad",
+      "topic": "biomarker",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.neurobiolaging.2026.12.008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258331/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43258218",
+      "title": "Lower risk of Parkinson's disease and dementia in patients with atrial fibrillation receiving direct oral anticoagulants: A nationwide cohort study.",
+      "journal": "Parkinsonism & related disorders",
+      "date": "2026-12-28",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.parkreldis.2026.109110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258218/",
+      "source": "PubMed",
+      "research_type": "cohort",
+      "selection_signals": [
+        "cohort",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43258059",
+      "title": "Developing an Equitable Machine Learning-Based Music Intervention for Older Adults At Risk for Alzheimer Disease: Pilot Algorithm Development and Validation Study.",
+      "journal": "JMIR formative research",
+      "date": "2026-12-30",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "ad",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "doi": "10.2196/84941",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258059/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43257382",
+      "title": "Efficacy and Safety of Butylphthalide-Based Regimens in Patients with Cognitive Impairment: A Systematic Review and Meta-Analysis.",
+      "journal": "Journal of visualized experiments : JoVE",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "other",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Video-Audio Media",
+        "Meta-Analysis"
+      ],
+      "doi": "10.3791/76799",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257382/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43256946",
+      "title": "The Clinical Generalizability Gap in AI-Based Alzheimer Disease Diagnosis: Systematic Review of Structural Patterns and Evidence-Based Recommendations.",
+      "journal": "JMIR medical informatics",
+      "date": "2026-12-07",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "doi": "10.2196/90632",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256946/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic",
+        "independent"
+      ],
+      "priority_score": 11,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43255632",
+      "title": "Summary of best evidence for dementia prevention in older adults with mild cognitive impairment.",
+      "journal": "Frontiers in public health",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "mci",
+      "topic": "prevention",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "doi": "10.3389/fpubh.2026.1958839",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255632/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43255612",
+      "title": "Hippocampal subfield volume and individualized structural covariance network alterations in chronic kidney disease patients with mild cognitive impairment.",
+      "journal": "Frontiers in neuroscience",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "mci",
+      "topic": "other",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.3389/fnins.2026.1969324",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255612/",
+      "source": "PubMed",
+      "research_type": "validation",
+      "selection_signals": [
+        "validation",
+        "independent"
+      ],
+      "priority_score": 9,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43255511",
+      "title": "Cerebral blood flow alterations in type 2 diabetes mellitus: a systematic review and meta-analysis of perfusion MRI studies with an exploratory synthesis of neurovascular coupling.",
+      "journal": "Frontiers in endocrinology",
+      "date": "2026-12-15",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "other",
+      "topic": "imaging",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "doi": "10.3389/fendo.2026.1991922",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255511/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43255237",
+      "title": "Implementing an Artificial Intelligence Conversational Agent for Dementia Care Communication Training: Qualitative Findings From a Randomised Controlled Trial.",
+      "journal": "Dementia (London, England)",
+      "date": "2026-12-30",
+      "pubmed_entry_date": "2026-12-30",
+      "disease": "other",
+      "topic": "treatment",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1177/14713012261519924",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255237/",
+      "source": "PubMed",
+      "research_type": "trial",
+      "selection_signals": [
+        "rct"
+      ],
+      "priority_score": 10,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43254779",
+      "title": "A systematic review of the psychometric properties of questionnaires assessing participation among older adults living with neurocognitive disorders.",
+      "journal": "Aging & mental health",
+      "date": "2026-12-29",
+      "pubmed_entry_date": "2026-12-29",
+      "disease": "ad",
+      "topic": "diagnosis",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "doi": "10.1080/13607863.2026.2784343",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254779/",
+      "source": "PubMed",
+      "research_type": "systematic",
+      "selection_signals": [
+        "systematic"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
+    {
+      "id": "43254135",
+      "title": "Shared genetic risk for Alzheimer's disease and schizophrenia implicates ADAM10 regulation at single-cell resolution.",
+      "journal": "Neurobiology of disease",
+      "date": "2026-12-29",
+      "pubmed_entry_date": "2026-12-29",
+      "disease": "ad",
+      "topic": "pathology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.nbd.2026.107736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254135/",
+      "source": "PubMed",
+      "research_type": "discovery",
+      "selection_signals": [
+        "discovery",
+        "large_sample"
+      ],
+      "priority_score": 8,
+      "journal_tiebreak": 0,
+      "selected_on": "2027-01-01"
+    },
     {
       "id": "43253000",
       "title": "Validity of App-Assisted Functional Assessment Staging of Dementia by Family Caregivers.",
